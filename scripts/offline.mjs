@@ -12,6 +12,7 @@ function main(file) {
   const html = read(dist + file).match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1]
   if (!html) throw new Error('无法提取网页正文 ' + file)
   return html.replace(/<!--[\s\S]*?-->/g, '')
+    .replace(/<a class="offline-download"[^>]*>[^<]*<\/a>/g, '')
     .replace(/<a class="header-anchor".*?<\/a>/g, '')
     .replace(/<button title="Copy Code"[^>]*><\/button><span class="lang">[^<]*<\/span>/g, '')
     .replace(/ id="([^"]+)"/g, (all, id) => file === 'index.html' ? all : ' id="' + anchor(file) + '--' + id + '"')
@@ -39,7 +40,7 @@ const html = [
   '<a class="brand" href="#start"><img width="26" height="26" src="' + svg('mark') + '" alt="">春节行动指南</a>',
   '<a href="#quick-title">饭桌急用</a><a href="#guide-title">目录</a>',
   '</nav></header><main><div class="festival">', cover, '</div>',
-  '<p class="note">离线版 · 全书可用浏览器「在页面中查找」搜索。打开外部资料需要联网。</p>',
+  '<p class="note">离线版 · 可用浏览器「在页面中查找」搜索全书，外部资料需要联网。<br>《春节行动指南》贡献者 · <a href="https://github.com/chenjianhui01/spring-festival-action-guide">查看更新</a> · <a href="https://github.com/chenjianhui01/spring-festival-action-guide/blob/main/LICENSE.md">原创内容 CC BY-SA 4.0，代码 MIT</a></p>',
   articles, '</main><script>',
   'const topics = ' + JSON.stringify(snippets).replaceAll('<','\\u003c'),
   read('scripts/offline-client.js'), '</script></body></html>'
@@ -53,4 +54,5 @@ if (/\ssrc="(?!data:)/.test(html)) throw new Error('离线版有未嵌入的资�
 mkdirSync('delivery', { recursive: true })
 const out = 'delivery/spring-festival-action-guide.html'
 writeFileSync(out, html)
+writeFileSync(dist + 'spring-festival-action-guide.html', html)
 console.log('离线手册已生成 ' + out)

@@ -8,10 +8,10 @@
   },
   "scripts": {
     "docs:dev": "vitepress dev docs --host 127.0.0.1",
-    "docs:build": "vitepress build docs",
+    "docs:build": "vitepress build docs && node scripts/offline.mjs",
     "docs:preview": "vite preview --host 127.0.0.1 --outDir docs/.vitepress/dist",
     "check": "node scripts/check.mjs && npm run docs:build && node scripts/check.mjs --site",
-    "docs:offline": "npm run docs:build && node scripts/offline.mjs"
+    "docs:offline": "npm run docs:build"
   },
   "devDependencies": {
     "vite": "6.4.6",

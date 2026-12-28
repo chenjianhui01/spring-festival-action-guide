@@ -20,4 +20,4 @@ body:
     id: reference
     attributes:
       label: 来源、适用范围和日期
-      description: 票务、出行、活动等可能变化的信息请提供官方链接和年份。
+      description: 票务、出行、活动等可能变化的信息请只提供官方链接和年份。社交平台经验用检索词和日期说明，不附原帖链接。

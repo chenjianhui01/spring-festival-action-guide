@@ -59,7 +59,7 @@ export default defineConfig({
       provider: 'local',
       options: {
         disableQueryPersistence: true,
-        miniSearch: { options: { tokenize: indexTerms }, searchOptions: { fuzzy: false, combineWith: 'AND' } },
+        miniSearch: { options: { tokenize: indexTerms }, searchOptions: { fuzzy: false, combineWith: 'AND', boost: { title: 8, titles: 1.5, text: 1 } } },
         translations: {
           button: { buttonText: '搜索手册', buttonAriaLabel: '搜索手册' },
           modal: {

@@ -28,6 +28,6 @@ body:
     id: source
     attributes:
       label: 你从哪里知道的？
-      description: 亲历或家人口述可直接说明。公开资料请附链接和年份，活动安排请注明适用日期。
+      description: 亲历或家人口述可直接说明。官方资料请附链接和年份，民间讨论写检索词和时间，不附原帖或推广链接，活动安排请注明适用日期。
     validations:
       required: true

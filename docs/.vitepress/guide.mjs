@@ -17,25 +17,68 @@ export function answers() {
 
 const group = (folder, title, items) => ({
   text: title,
+  collapsed: true,
   items: items.map(([slug, text]) => ({ text, link: '/' + folder + '/' + slug }))
 })
 
 export const chapters = [
   group('homecoming', '返乡攻略', [
-    ['', '行程总览'], ['tickets', '抢票与候补'], ['packing', '行李清单'],
-    ['driving', '长途自驾'], ['transit', '乘车与转机']
+    ['', '行程总览'],
+    ['calendar', '2027 日历与购票提醒'],
+    ['budget', '往返和人情预算'],
+    ['channels', '买票平台与避坑'],
+    ['tickets', '抢票与候补'],
+    ['changes', '退票、改签与停运'],
+    ['family', '带娃与陪长辈'],
+    ['packing', '行李清单'],
+    ['goods', '年货与限带物品'],
+    ['station', '证件、错站与失物'],
+    ['transit', '乘车与换乘'],
+    ['flight', '航班变化与跨境转机'],
+    ['driving', '长途自驾与堵车'],
+    ['accident', '车祸、抛锚与报警'],
+    ['scams', '识别假客服和假红包']
   ]),
   group('customs', '各地习俗', [
-    ['', '南北差异'], ['visiting', '做客与禁忌'],
+    ['', '南北差异与地方索引'],
+    ['year', '从腊八到元宵'],
+    ['kinship', '亲戚怎么叫'],
+    ['greetings', '进门拜年与回信'],
+    ['visiting', '做客与禁忌'],
     ...places.map(([slug, text]) => ['places/' + slug, text])
   ]),
   group('social', '社交生存', [
-    ['', '饭桌急用'], ['salary', '工资和年终奖'], ['relationships', '催婚和相亲'],
-    ['children', '催生和二胎'], ['toasts', '敬酒与劝酒'], ['red-envelopes', '红包礼仪']
+    ['', '饭桌急用'],
+    ['ties', '人情世故与边界'],
+    ['salary', '工资和年终奖'],
+    ['relationships', '催婚和相亲'],
+    ['children', '催生和二胎'],
+    ['toasts', '敬酒与劝酒'],
+    ['red-envelopes', '红包礼仪'],
+    ['work', '找工作与转行'],
+    ['housing', '买房与房贷'],
+    ['study', '成绩和攀比'],
+    ['appearance', '胖瘦和穿衣'],
+    ['loans', '借钱与担保'],
+    ['visits', '过年回谁家'],
+    ['favors', '求内推与托人情'],
+    ['kids', '孩子不想表演'],
+    ['photos', '拍照、直播和转发'],
+    ['chores', '年夜饭谁来收尾']
   ]),
   group('fun', '休闲娱乐', [
-    ['', '饭后时间表'], ['games', '家庭游戏'], ['movies', '电影推荐'],
-    ['icebreakers', '破冰话题'], ['outing', '半日出游']
+    ['', '从备菜到散场'],
+    ['dinner', '八人家宴与订桌'],
+    ['leftovers', '留饭、收菜与忌口'],
+    ['icebreakers', '聚会破冰'],
+    ['games', '九种家庭游戏'],
+    ['riddles', '十八道灯谜'],
+    ['party', '半小时家庭春晚'],
+    ['movies', '十二部电影'],
+    ['outing', '半日出游'],
+    ['remote', '视频拜年'],
+    ['rental', '出租屋里的春节'],
+    ['solo', '一个人过年与值班']
   ])
 ]
 

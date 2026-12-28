@@ -7,17 +7,23 @@ const files = import.meta.glob('../../social/!(index).md', { query: '?raw', impo
 const topics = readReplies(slug => files['../../social/' + slug + '.md'])
 
 const chapters = [
-  { path: 'homecoming', name: '返乡攻略', text: '先把回家的路安排好', links: [['抢票候补', 'tickets'], ['打包清单', 'packing'], ['自驾', 'driving'], ['乘车', 'transit']] },
-  { path: 'customs', name: '各地习俗', text: '第一次登门，知道怎么问', links: [['南北差异', ''], ['拜年礼数', 'visiting'], ['地方年俗', '#选一站-跟着当地人过年']] },
-  { path: 'social', name: '社交生存', text: '接得住关心，也守得住隐私', links: [['问工资', 'salary'], ['催婚', 'relationships'], ['催生', 'children'], ['劝酒', 'toasts'], ['红包', 'red-envelopes']] },
-  { path: 'fun', name: '休闲娱乐', text: '饭后一起玩，谁也不冷场', links: [['游戏', 'games'], ['电影', 'movies'], ['破冰', 'icebreakers'], ['半日游', 'outing']] }
+  { path: 'homecoming', name: '返乡攻略', text: '买得到票，也赶得上最后一班车',
+    links: [['买票避坑', 'channels'], ['候补', 'tickets'], ['退改签', 'changes'], ['行李', 'packing'], ['堵车', 'driving'], ['事故报警', 'accident']] },
+  { path: 'customs', name: '各地习俗', text: '认亲戚、说吉利话、尝家乡味',
+    links: [['年俗日历', 'year'], ['亲戚称呼', 'kinship'], ['拜年话', 'greetings'], ['登门礼数', 'visiting'], ['十五地年俗', '#选一站-跟着当地人过年']] },
+  { path: 'social', name: '社交生存', text: '被问得太细，想怼就怼，想拒就拒',
+    links: [['人情世故', 'ties'], ['回谁家', 'visits'], ['敬酒', 'toasts'], ['红包', 'red-envelopes'], ['借钱', 'loans'], ['家务分工', 'chores']] },
+  { path: 'fun', name: '休闲娱乐', text: '摆得下一桌，也过得好一个人',
+    links: [['年夜饭', 'dinner'], ['游戏', 'games'], ['灯谜', 'riddles'], ['电影', 'movies'], ['出租屋过年', 'rental'], ['值班', 'solo']] }
 ]
 function chapterUrl(folder, name = '') {
   const suffix = name && !name.startsWith('#') ? name + '.html' : name
   return withBase('/' + folder + '/' + suffix)
 }
 
-const stages = ['先接一句', '继续追问', '想结束']
+const stages = ['直接回怼', '明确拒绝', '婉转回绝']
+const canDownload = import.meta.env.PROD
+const expanded = ref(false)
 const selected = ref(0)
 const stage = ref(0)
 const topic = computed(() => topics[selected.value])
@@ -28,6 +34,10 @@ function choose(index, step = 0) {
   selected.value = index
   stage.value = step
   copyState.value = ''
+}
+function toggleTopics() {
+  expanded.value = !expanded.value
+  if (!expanded.value && selected.value >= 5) choose(0)
 }
 async function copyReply() {
   const text = reply.value
@@ -53,13 +63,22 @@ async function copyReply() {
         <p class="kicker" lang="en">Spring Festival Action Guide</p>
         <h1 id="book-title">春节<span>行动指南</span></h1>
         <p class="intro">从抢票回家到年夜饭，陪你过个自在年。</p>
+        <div class="read-tools">
+          <a :href="chapterUrl('homecoming', 'calendar')">2027 放假与购票日历 <span aria-hidden="true">→</span></a>
+          <a v-if="canDownload" class="offline-download" download="spring-festival-action-guide.html"
+            :href="withBase('/spring-festival-action-guide.html')" title="将整本手册保存为单个 HTML 文件">下载离线版 ↓</a>
+        </div>
       </div>
       <img :src="withBase('/feast.svg')" width="480" height="268" alt="两只饺子举着红包拜年" />
     </section>
     <section class="quick" aria-labelledby="quick-title">
       <div class="quick-top">
-        <h2 id="quick-title">饭桌急用</h2>
-        <div class="questions" role="group" aria-label="现在聊到哪一题">
+        <div class="quick-head">
+          <h2 id="quick-title">饭桌急用</h2>
+          <button class="more-topics" type="button" :aria-expanded="expanded"
+            aria-controls="talk-topics" @click="toggleTopics">{{ expanded ? '收起话题 −' : '全部 ' + topics.length + ' 题 ＋' }}</button>
+        </div>
+        <div id="talk-topics" class="questions" :class="{ expanded }" role="group" aria-label="现在聊到哪一题">
           <button v-for="(item, i) in topics" :key="item.label" type="button"
             :aria-pressed="selected === i" @click="choose(i)">{{ item.label }}</button>
         </div>

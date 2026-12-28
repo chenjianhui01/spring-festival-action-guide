@@ -54,6 +54,16 @@ a:focus-visible, button:focus-visible {
   user-select: text;
 }
 .vp-doc table { width: 100%; }
+.vp-doc details {
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  padding: 0 18px;
+  margin: 10px 0 24px;
+  background: #fdf8ef;
+}
+.vp-doc details summary { color: var(--jade); font-weight: 650; line-height: 1.6; padding: 11px 0; cursor: pointer; }
+.vp-doc details[open] summary { border-bottom: 1px solid var(--rule); }
+.vp-doc details p { margin: 12px 0; }
 .vp-doc th, .vp-doc td { padding: 11px 13px; text-align: left; vertical-align: top; }
 .vp-doc th { color: #69371f; background: #f8ecd9; }
 .vp-doc tr:nth-child(2n) { background: #fdf8ef; }
@@ -108,6 +118,9 @@ a:focus-visible, button:focus-visible {
 }
 .masthead h1 span { color: var(--ink); }
 .intro { color: #714d39; font-size: clamp(16px, 1.5vw, 20px); line-height: 1.55; }
+.read-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 18px; margin-top: 8px; }
+.read-tools a { color: var(--jade); font-size: 15px; font-weight: 600; padding-block: 5px; }
+.read-tools .offline-download { color: var(--red); }
 .quick {
   overflow: hidden;
   background: #fffefa;
@@ -123,11 +136,16 @@ a:focus-visible, button:focus-visible {
 }
 .festival h2, .shelf h3 { font-family: var(--serif); font-weight: 800; }
 .festival h2 { font-size: 25px; line-height: 1.45; letter-spacing: .03em; }
-.questions, .stages { display: flex; align-items: center; }
-.questions { gap: 9px; }
+.quick-head { display: flex; gap: 17px; align-items: center; flex-shrink: 0; }
+.more-topics { border: 1px solid #efb59a; border-radius: 18px; padding: 5px 12px; font-size: 14px; min-height: 34px; line-height: 1.4; color: #fff6df; }
+.more-topics:focus-visible { outline-color: white; }
+.more-topics:hover { background: #902718; }
+.stages { display: flex; align-items: center; }
+.questions { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); width: min(100%, 525px); gap: 7px; }
+.questions:not(.expanded) button:nth-child(n+6) { display: none; }
 .questions button, .stages button, .tools button, .tools a { min-height: 40px; }
 .questions button {
-  padding: 6px 21px;
+  padding: 6px 5px; white-space: nowrap;
   border-radius: 50px;
   font-size: 16px;
   font-weight: 600;
@@ -216,7 +234,7 @@ a:focus-visible, button:focus-visible {
   .shelf article:nth-child(even) { padding-right: 0; }
   .masthead { padding-inline: 12px; }
   .quick-top { padding-inline: 24px; }
-  .questions button { padding-inline: 15px; }
+  .quick-head { gap: 12px; }
   .answer { padding-inline: 24px; }
 }
 @media (max-width: 760px) {
@@ -230,8 +248,12 @@ a:focus-visible, button:focus-visible {
   .intro { font-size: 14px; line-height: 1.5; }
   .quick-top { flex-direction: column; align-items: stretch; padding: 15px 17px 12px; gap: 8px; }
   .festival h2 { font-size: 22px; }
-  .questions { justify-content: space-between; gap: 3px; }
-  .questions button { flex: 1; min-height: 40px; padding: 5px 3px; font-size: 15px; }
+  .read-tools { margin-top: 4px; gap: 2px 14px; }
+  .read-tools a { font-size: 13px; }
+  .quick-head { justify-content: space-between; }
+  .more-topics { font-size: 13px; }
+  .questions { width: 100%; gap: 3px; }
+  .questions button { min-height: 40px; padding: 5px 1px; font-size: clamp(14px, 4vw, 16px); }
   .answer { padding: 18px; }
   .question { font-size: 15px; }
   .response blockquote { font-size: 21px; }
@@ -266,6 +288,8 @@ a:focus-visible, button:focus-visible {
   .masthead img { width: 36%; top: 22px; }
   .masthead h1 { font-size: 27px; }
   .intro { font-size: 13px; }
+  .read-tools { column-gap: 10px; }
+  .questions button { font-size: 14px; }
   .compact-nav a { margin: 0; }
 }
 @media print {
