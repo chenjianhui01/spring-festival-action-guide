@@ -88,6 +88,7 @@ spring-festival-action-guide/
 │   │   ├── icebreakers.md            聚会破冰
 │   │   ├── games.md                  九种家庭游戏
 │   │   ├── gambling.md               春节赌博骗局与拒赌
+│   │   ├── fireworks.md              烟花爆竹与禁放
 │   │   ├── riddles.md                十八道灯谜
 │   │   ├── party.md                  半小时家庭春晚
 │   │   ├── outing.md                 半日出游

@@ -19,6 +19,7 @@
 | 春节要值班，工资和补休怎么算 | [法定节假日、休息日和值班](docs/social/holiday-work.md) · [2027 春节日历](docs/homecoming/calendar.md) |
 | 结婚后回哪家过年，两边都在等答复 | [五种过法和怎么开口](docs/social/visits.md) · [接父母来过年](docs/homecoming/family.md) |
 | 亲戚凑牌局，群里抢红包还要赔钱 | [春节赌博骗局与拒赌](docs/fun/gambling.md) · [换个不赌钱的游戏](docs/fun/games.md) |
+| 想放烟花，又不知道小区和公园能不能放 | [先查禁放区和限放时段](docs/fun/fireworks.md) · [带孩子出门](docs/fun/outing.md) |
 | 给父母订票，还要带孩子和年货 | [老人和儿童出行](docs/homecoming/family.md) · [能带上车或飞机吗](docs/homecoming/goods.md) |
 | 刚领工资，爸妈替我答应了红包 | [第一年该不该发](docs/social/first-pay.md) · [孩子人数不同，回礼怎么算](docs/social/return-gifts.md) |
 | 第一次登门，礼盒买多了又怕人家要回礼 | [年礼怎么挑和怎么退](docs/social/gifts.md) · [亲戚说睡沙发就行](docs/social/hosting.md) |
@@ -85,7 +86,7 @@
 | [01 返乡攻略 · 16 页](docs/homecoming/index.md) | [行李清单](docs/homecoming/packing.md) · [长途自驾](docs/homecoming/driving.md) · [换乘时间倒推](docs/homecoming/transit.md) · [买错票怎么改](docs/homecoming/changes.md) · [春节反诈](docs/homecoming/scams.md) · [节后重启](docs/homecoming/after-holiday.md) |
 | [02 各地习俗 · 20 页](docs/customs/index.md) | [从腊八到元宵](docs/customs/year.md) · [北京庙会](docs/customs/places/beijing.md) · [汕头红桃粿](docs/customs/places/shantou.md) · [新加坡捞鱼生](docs/customs/places/singapore.md) · [温哥华新春大游行](docs/customs/places/vancouver.md) |
 | [03 社交生存 · 26 页](docs/social/index.md) | [替伴侣解围](docs/social/children.md) · [劝酒与散席](docs/social/toasts.md) · [红包预算](docs/social/red-envelopes.md) · [两家都想吃除夕饭](docs/social/visits.md) · [春节值班与加班](docs/social/holiday-work.md) · [晒娃和转发](docs/social/photos.md) |
-| [04 休闲娱乐 · 12 页](docs/fun/index.md) | [9 种家庭游戏](docs/fun/games.md) · [春节赌博骗局](docs/fun/gambling.md) · [18 道灯谜](docs/fun/riddles.md) · [家庭春晚](docs/fun/party.md) · [破冰话题](docs/fun/icebreakers.md) · [半日出游](docs/fun/outing.md) |
+| [04 休闲娱乐 · 13 页](docs/fun/index.md) | [9 种家庭游戏](docs/fun/games.md) · [春节赌博骗局](docs/fun/gambling.md) · [烟花爆竹与禁放](docs/fun/fireworks.md) · [18 道灯谜](docs/fun/riddles.md) · [家庭春晚](docs/fun/party.md) · [半日出游](docs/fun/outing.md) |
 | [一起写](CONTRIBUTING.md) | [投稿示例和流程](CONTRIBUTING.md) · [完整目录、检查与网站部署](DEPLOYMENT.md) |
 
 ## 快速开始
@@ -183,11 +184,11 @@ npm run docs:dev
 
 ### 外部指南使用说明
 
-检索入口为 [HuiTurn/HowToLiveBetter](https://github.com/HuiTurn/HowToLiveBetter)。具体内容回到原始仓库核对，许可和使用方式如下。
+部分指南可通过 [HuiTurn/HowToLiveBetter](https://github.com/HuiTurn/HowToLiveBetter) 聚合查看，四本原始仓库如下。具体内容回到原始仓库核对，许可和使用方式如下。
 
 | 来源 | 许可 | 本项目如何使用 |
 | --- | --- | --- |
-| [《人情世故指南》](https://github.com/changxueyi/renqing-shigu) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | 直接引入并改写第 11 章第 16、17 条，分别用于[返程前道别](docs/homecoming/after-holiday.md#返程前留十分钟道别)和[饭桌借钱先移到私下](docs/social/loans.md#饭桌上第一次开口借钱先把决定移到私下)。已在对应段落署名并注明修改。 |
+| [《人情世故指南》](https://github.com/changxueyi/renqing-shigu) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | 直接引入并改写第 11 章第 16、17 条，分别用于[返程前道别](docs/homecoming/after-holiday.md#返程前留十分钟道别)和[饭桌借钱先移到私下](docs/social/loans.md#饭桌上第一次开口借钱先把决定移到私下)。第 13 条作为[烟花爆竹与禁放](docs/fun/fireworks.md)的选题线索，按官方条例重新撰写。已在对应段落署名并注明修改。 |
 | [《人间防骗指南》](https://github.com/QERSSD/HowToAvoidScams) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | 只作选题线索。视频办案、AI 换脸、借卡跑分和给父母防骗等内容均按公安、法院、央视等官方来源重新核对后改写，未直接复制正文。 |
 | [《人生进阶指南》](https://github.com/byoungd/up) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | 只作选题线索。节后重启、最小行动和家庭沟通方法按春节场景重新撰写，未直接复制正文。 |
 | [《高性价比职场指南》](https://github.com/goodseafly/how-to-make-work-pay) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | 只作选题线索。春节值班、加班费和年终奖内容按国务院、人社部、最高人民法院等官方来源重新核对后改写，未直接复制正文。 |
@@ -204,7 +205,7 @@ npm run docs:dev
 
 ## 项目进度
 
-- [x] 四篇手册增补到 74 页，含 15 地年俗、20 个饭桌问题的 60 种答法和过节操作清单。
+- [x] 四篇手册增补到 75 页，含 15 地年俗、20 个饭桌问题的 60 种答法和过节操作清单。
 - [x] 网站与 Markdown 共用正文，提供中文搜索、投稿表单、自动检查和离线版。
 - [x] 对照公开讨论和评论，整理同一场景下的回怼、拒绝和婉拒，补上追问与同桌接话。
 - [x] 补充人情往来、独居过年，核对五个平台的公开内容与评论。
@@ -215,11 +216,11 @@ npm run docs:dev
 - [x] 增补刚工作发红包、孩子人数不同、年礼、催款、托关系和留宿，扩充借钱、内推与旧人情。
 - [x] 复核资料链接、手机排版和离线版，检查 20 题的切换、复制与正文跳转。
 - [x] 补查亲友聚餐和人情礼账，整理父母随礼、婚后年礼和家庭聚餐分账。
-- [x] 复测 62 组搜索词、四种分账算例和 76 个阅读页在 11 种屏幕宽度下的排版，核对离线版。
+- [x] 复测 83 组搜索词、四种分账算例和 77 个阅读页在 11 种屏幕宽度下的排版，核对离线版。
 - [x] 复核婚后团聚的不同安排和照料分工，更新休闲篇目录。
 - [x] 补充春节反诈、赌博骗局、车站丢手机的处理办法和给家人的暖心提醒。
 - [x] 复测婚后团聚、防骗与拒赌的站内搜索、页面跳转、手机阅读和离线版。
-- [x] 对照四本 GitHub 指南核对许可与选题，补充节后重启、春节值班加班、AI 视频反诈、借卡跑分和家庭沟通方法。
+- [x] 对照四本 GitHub 指南核对许可与选题，补充节后重启、春节值班加班、AI 视频反诈、借卡跑分、烟花爆竹和家庭沟通方法。
 - [x] 复测新增页面、搜索词、手机排版和离线版，发布到 GitHub Pages。
 - [ ] 下一轮结合读者投稿补地方差异。春运公告和各地活动时间发布后，复核购票提醒、开放日期与预约入口。
 

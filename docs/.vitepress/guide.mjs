@@ -83,6 +83,7 @@ export const chapters = [
     ['icebreakers', '聚会破冰'],
     ['games', '九种家庭游戏'],
     ['gambling', '春节赌博骗局与拒赌'],
+    ['fireworks', '烟花爆竹与禁放'],
     ['riddles', '十八道灯谜'],
     ['party', '半小时家庭春晚'],
     ['outing', '半日出游'],

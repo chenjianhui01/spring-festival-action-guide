@@ -19,4 +19,4 @@
 
 上述许可只覆盖本项目有权授权的内容。第三方依赖、所引资料、影片和外部链接中的作品遵循各自的许可或使用条件。项目不主张对传统习俗、公共事实或通用说法享有独占权利。
 
-本项目直接引入并标注的[《人情世故指南》](https://github.com/changxueyi/renqing-shigu)片段仍按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 提供，具体位置和修改说明见 [README 的外部指南使用说明](README.md#外部指南使用说明)。《人间防骗指南》《人生进阶指南》《高性价比职场指南》只作选题线索，正文未直接并入本项目。
+本项目直接引入并标注的[《人情世故指南》](https://github.com/changxueyi/renqing-shigu)来源内容按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 提供；本项目对来源内容的改写、编排和新增说明按 CC BY-SA 4.0 提供。具体位置和修改说明见 [README 的外部指南使用说明](README.md#外部指南使用说明)。《人间防骗指南》《人生进阶指南》《高性价比职场指南》只作选题线索，正文未直接并入本项目。
