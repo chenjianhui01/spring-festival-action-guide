@@ -35,4 +35,4 @@
 
 先确定谁现在能到场、需要做什么、下一班谁接手。新通知可以很短。「今晚我留下陪外公，初二先不确定。明天十点前我再回话，菜不用多备。」家人的具体病情、矛盾和决定经过不用在大群解释。
 
-[2027 年春节日历](../homecoming/calendar.md) · [父母来过年](../homecoming/family.md) · [分配家务](chores.md)
+[2027 年春节日历](../homecoming/calendar.md) · [父母来过年](../homecoming/family.md) · [分配家务](chores.md) · [借住变长住，怎么提前说](hosting.md)

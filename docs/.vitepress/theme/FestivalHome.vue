@@ -12,7 +12,7 @@ const chapters = [
   { path: 'customs', name: '各地习俗', text: '认亲戚、说吉利话、尝家乡味',
     links: [['年俗日历', 'year'], ['亲戚称呼', 'kinship'], ['拜年话', 'greetings'], ['登门礼数', 'visiting'], ['十五地年俗', '#选一站-跟着当地人过年']] },
   { path: 'social', name: '社交生存', text: '被问得太细，想怼就怼，想拒就拒',
-    links: [['人情世故', 'ties'], ['回谁家', 'visits'], ['敬酒', 'toasts'], ['红包', 'red-envelopes'], ['借钱', 'loans'], ['家务分工', 'chores']] },
+    links: [['人情世故', 'ties'], ['红包', 'red-envelopes'], ['回礼', 'return-gifts'], ['送礼', 'gifts'], ['借钱', 'loans'], ['托关系', 'connections']] },
   { path: 'fun', name: '休闲娱乐', text: '摆得下一桌，也过得好一个人',
     links: [['年夜饭', 'dinner'], ['游戏', 'games'], ['灯谜', 'riddles'], ['电影', 'movies'], ['出租屋过年', 'rental'], ['值班', 'solo']] }
 ]
