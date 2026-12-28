@@ -74,7 +74,7 @@ function checkSite() {
   }
   verify(read(dist + 'contribute.html').includes(read('CONTRIBUTING.md').match(/^## (.+)$/m)[1]), '贡献指南未被正确引入')
   verify(read(dist + 'homecoming/packing.html').includes('type="checkbox"'), '行李清单缺少复选框')
-  verify(read(dist + 'fun/movies.html').includes('class="wide-table"'), '窄屏表格标记缺失')
+  verify(read(dist + 'social/return-gifts.html').includes('class="wide-table"'), '窄屏表格标记缺失')
   console.log('已检查 ' + html.length + ' 份 HTML（含 404 页），' + checked + ' 个站内链接与资源引用。站点前缀 ' + base)
 }
 

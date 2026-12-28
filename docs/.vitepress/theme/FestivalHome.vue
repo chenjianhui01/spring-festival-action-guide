@@ -8,13 +8,13 @@ const topics = readReplies(slug => files['../../social/' + slug + '.md'])
 
 const chapters = [
   { path: 'homecoming', name: '返乡攻略', text: '买得到票，也赶得上最后一班车',
-    links: [['买票避坑', 'channels'], ['候补', 'tickets'], ['退改签', 'changes'], ['行李', 'packing'], ['堵车', 'driving'], ['事故报警', 'accident']] },
+    links: [['买票避坑', 'channels'], ['候补', 'tickets'], ['退改签', 'changes'], ['行李', 'packing'], ['堵车', 'driving'], ['事故报警', 'accident'], ['反诈', 'scams']] },
   { path: 'customs', name: '各地习俗', text: '认亲戚、说吉利话、尝家乡味',
     links: [['年俗日历', 'year'], ['亲戚称呼', 'kinship'], ['拜年话', 'greetings'], ['登门礼数', 'visiting'], ['十五地年俗', '#选一站-跟着当地人过年']] },
   { path: 'social', name: '社交生存', text: '被问得太细，想怼就怼，想拒就拒',
-    links: [['人情世故', 'ties'], ['红包', 'red-envelopes'], ['回礼', 'return-gifts'], ['送礼', 'gifts'], ['借钱', 'loans'], ['托关系', 'connections']] },
+    links: [['人情世故', 'ties'], ['红包', 'red-envelopes'], ['回礼', 'return-gifts'], ['送礼', 'gifts'], ['借钱', 'loans'], ['托关系', 'connections'], ['回谁家', 'visits']] },
   { path: 'fun', name: '休闲娱乐', text: '摆得下一桌，也过得好一个人',
-    links: [['年夜饭', 'dinner'], ['游戏', 'games'], ['灯谜', 'riddles'], ['电影', 'movies'], ['出租屋过年', 'rental'], ['值班', 'solo']] }
+    links: [['年夜饭', 'dinner'], ['游戏', 'games'], ['灯谜', 'riddles'], ['识破赌局', 'gambling'], ['出租屋过年', 'rental'], ['值班', 'solo']] }
 ]
 function chapterUrl(folder, name = '') {
   const suffix = name && !name.startsWith('#') ? name + '.html' : name

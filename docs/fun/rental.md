@@ -55,4 +55,4 @@
 
 节日里也可能有低落或社交压力，福州市卫健委整理了[节日期间的情绪调适建议](https://www.fuzhou.gov.cn/zgfzzt/swjw/fzwj/jkkp/202501/t20250127_4970488.htm)。如果低落持续影响吃饭、睡眠或日常生活，可以找信任的人谈谈，寻求专业帮助。
 
-[有人想来借住，怎么婉拒](../social/hosting.md) · [留校、值班和夜班](solo.md) · [适合今晚的电影](movies.md) · [视频拜年](remote.md) · [临时改成回家，去哪买票](../homecoming/channels.md)
+[有人想来借住，怎么婉拒](../social/hosting.md) · [留校、值班和夜班](solo.md) · [视频拜年](remote.md) · [临时改成回家，去哪买票](../homecoming/channels.md)

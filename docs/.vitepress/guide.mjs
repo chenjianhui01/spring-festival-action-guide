@@ -37,7 +37,7 @@ export const chapters = [
     ['flight', '航班变化与跨境转机'],
     ['driving', '长途自驾与堵车'],
     ['accident', '车祸、抛锚与报警'],
-    ['scams', '识别假客服和假红包']
+    ['scams', '春节反诈与紧急止付']
   ]),
   group('customs', '各地习俗', [
     ['', '南北差异与地方索引'],
@@ -66,7 +66,7 @@ export const chapters = [
     ['appearance', '胖瘦和穿衣'],
     ['loans', '借钱与担保'],
     ['repayment', '催还钱与分期对账'],
-    ['visits', '过年回谁家'],
+    ['visits', '婚后回谁家过年'],
     ['hosting', '亲戚留宿与接待'],
     ['favors', '求内推与托人情'],
     ['connections', '托关系、递话与旧人情'],
@@ -80,9 +80,9 @@ export const chapters = [
     ['leftovers', '留饭、收菜与忌口'],
     ['icebreakers', '聚会破冰'],
     ['games', '九种家庭游戏'],
+    ['gambling', '春节赌博骗局与拒赌'],
     ['riddles', '十八道灯谜'],
     ['party', '半小时家庭春晚'],
-    ['movies', '十二部电影'],
     ['outing', '半日出游'],
     ['remote', '视频拜年'],
     ['rental', '出租屋里的春节'],

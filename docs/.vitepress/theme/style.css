@@ -54,6 +54,7 @@ a:focus-visible, button:focus-visible {
   user-select: text;
 }
 .vp-doc table { width: 100%; }
+.vp-doc table code { white-space: normal; overflow-wrap: anywhere; }
 .vp-doc details {
   border: 1px solid var(--rule);
   border-radius: 10px;

@@ -78,4 +78,4 @@
 
 **同桌帮一句**　「钱的事留给他们私下聊。今天没有人要在这儿表态。」
 
-[已借出去，怎么催、怎么确认部分还款](repayment.md) · [全家出游怎么分账](../homecoming/budget.md) · [不想透露收入](salary.md)
+[借钱翻本，怎么帮忙又不垫钱](../fun/gambling.md) · [已借出去，怎么催、怎么确认部分还款](repayment.md) · [全家出游怎么分账](../homecoming/budget.md) · [不想透露收入](salary.md)
