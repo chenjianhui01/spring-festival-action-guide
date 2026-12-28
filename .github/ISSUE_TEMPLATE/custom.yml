@@ -1,0 +1,33 @@
+name: 补一条年俗
+description: 记录你家、家乡或海外社区的一种过年方式
+title: "[年俗] 地区｜习俗名称"
+body:
+  - type: markdown
+    attributes:
+      value: "写到城市或文化圈就够了。这里是公开页面，请勿上传住址、电话、票面或能认出他人的照片。"
+  - type: input
+    id: location
+    attributes:
+      label: 哪里、谁家、什么时候
+      placeholder: 广东广州，部分家庭，春节前后
+    validations:
+      required: true
+  - type: textarea
+    id: tradition
+    attributes:
+      label: 怎么过？第一次参加怎么做？
+      description: 讲两三个具体动作就很有用。方便的话，再写一句常用的吉利话。
+    validations:
+      required: true
+  - type: textarea
+    id: variants
+    attributes:
+      label: 还有哪些不同的做法或讲究？
+      placeholder: 我外婆家这样过，邻居家会换一种做法。
+  - type: textarea
+    id: source
+    attributes:
+      label: 你从哪里知道的？
+      description: 亲历或家人口述可直接说明。公开资料请附链接和年份，活动安排请注明适用日期。
+    validations:
+      required: true

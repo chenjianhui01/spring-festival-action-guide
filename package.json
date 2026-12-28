@@ -1,0 +1,24 @@
+{
+  "name": "spring-festival-action-guide",
+  "private": true,
+  "description": "春节行动指南 · 返乡、年俗、饭桌问答与全家娱乐",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "docs:dev": "vitepress dev docs --host 127.0.0.1",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vite preview --host 127.0.0.1 --outDir docs/.vitepress/dist",
+    "check": "node scripts/check.mjs && npm run docs:build && node scripts/check.mjs --site",
+    "docs:offline": "npm run docs:build && node scripts/offline.mjs"
+  },
+  "devDependencies": {
+    "vite": "6.4.6",
+    "vitepress": "1.6.4",
+    "vue": "3.5.48"
+  },
+  "overrides": {
+    "vite": "$vite"
+  }
+}

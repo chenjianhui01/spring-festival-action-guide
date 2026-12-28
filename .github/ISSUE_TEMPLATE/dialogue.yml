@@ -1,0 +1,36 @@
+name: 贡献一句话术
+description: 先投一句也行，欢迎补上追问、收尾和帮人解围的办法
+title: "[话术] 场景｜对方问了什么"
+body:
+  - type: markdown
+    attributes:
+      value: "请用泛称和改写后的对白。别放真实姓名、单位、收入、病史、家庭计划或聊天截图。"
+  - type: textarea
+    id: situation
+    attributes:
+      label: 什么场合，谁问了什么？
+      placeholder: 家庭聚餐，熟悉的长辈当众问年终奖。
+    validations:
+      required: true
+  - type: textarea
+    id: response
+    attributes:
+      label: 你会怎么说？
+      description: 写一句能直接开口的话即可。对方再问怎么办？想结束时怎么说？
+    validations:
+      required: true
+  - type: dropdown
+    id: origin
+    attributes:
+      label: 这句话的来源
+      options:
+        - 亲自用过，已做匿名改写
+        - 现场听过，已做匿名改写
+        - 创作示例，未实测
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 当时效果怎么样？哪种关系或场合不适合？
+      description: 可以说说没接住的地方，或者同桌的人怎么帮忙。未实测可以留空。

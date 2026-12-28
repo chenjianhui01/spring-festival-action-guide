@@ -1,0 +1,23 @@
+name: 报错或建议
+description: 补充出行信息、游戏玩法、失效链接或其他建议
+title: "[建议] 页面或话题｜一句话概括"
+body:
+  - type: input
+    id: page
+    attributes:
+      label: 哪一页或哪个新话题？
+      placeholder: 页名、相对路径或新主题都可以
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 遇到了什么，希望怎么改？
+      description: 能说明原句和建议写法就更好了。请勿提交私人信息或完整票面。
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: 来源、适用范围和日期
+      description: 票务、出行、活动等可能变化的信息请提供官方链接和年份。

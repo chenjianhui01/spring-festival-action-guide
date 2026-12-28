@@ -1,0 +1,10 @@
+node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+.work/
+delivery/
+.DS_Store
+*.local
+*.log
+.env
+.env.*
