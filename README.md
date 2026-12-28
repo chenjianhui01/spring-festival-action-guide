@@ -63,7 +63,8 @@ npm run docs:dev
 
 - [x] 首版四篇手册共 21 页，含 15 句饭桌应答、三地年俗、三款家庭游戏和五部电影。
 - [x] 提供三种 Issue 表单和 PR 模板，欢迎直接投稿。
-- [x] 网站已配置中文搜索、单文件离线导出和 [GitHub Pages 自动部署](https://github.com/chenjianhui01/spring-festival-action-guide/actions/workflows/pages.yml)。
+- [x] [网页版](https://chenjianhui01.github.io/spring-festival-action-guide/)已上线，支持中文搜索。首版首页、21 页手册和投稿页均已通过未登录访问测试。
+- [x] 支持导出单文件离线版。合并到 `main` 后，GitHub Actions 会检查并更新网站，可查看[最近一次部署结果](https://github.com/chenjianhui01/spring-festival-action-guide/actions/workflows/pages.yml)。
 
 下一批优先征集更多地区的家宴习惯、方言拜年话和亲自用过的饭桌回答。每年春运前复核出行链接和活动信息。
 
