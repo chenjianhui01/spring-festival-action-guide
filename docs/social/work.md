@@ -33,3 +33,5 @@
 **同桌帮一句**　「先别给他开招聘会了。真有消息私下发，省得他漏看。」
 
 [被问工资](salary.md) · [亲戚给的工作不合适](favors.md) · [刚工作用不用发红包](first-pay.md) · [花钱保录的风险](connections.md)
+
+春节要值班、算加班费或考虑节后跳槽，另看[春节值班、加班与年终奖](holiday-work.md)和[节后重启](../homecoming/after-holiday.md)。

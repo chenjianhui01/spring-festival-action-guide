@@ -37,7 +37,8 @@ export const chapters = [
     ['flight', '航班变化与跨境转机'],
     ['driving', '长途自驾与堵车'],
     ['accident', '车祸、抛锚与报警'],
-    ['scams', '春节反诈与紧急止付']
+    ['scams', '春节反诈与紧急止付'],
+    ['after-holiday', '节后重启与返工']
   ]),
   group('customs', '各地习俗', [
     ['', '南北差异与地方索引'],
@@ -61,6 +62,7 @@ export const chapters = [
     ['gift-money', '父母随礼与份子钱'],
     ['dinner-bill', '聚餐买单与分账'],
     ['work', '找工作与转行'],
+    ['holiday-work', '春节值班、加班与年终奖'],
     ['housing', '买房与房贷'],
     ['study', '成绩和攀比'],
     ['appearance', '胖瘦和穿衣'],
