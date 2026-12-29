@@ -6,6 +6,8 @@
 
 ## 有些事想私下说
 
+[父母替我答应了](ties.md#钱给够了就该帮吗) · [压岁钱要上交吗](return-gifts.md#压岁钱要上交吗) · [兄弟姐妹分担费用](parents.md#兄弟姐妹怎么分担才公平) · [住院换班交接单](aging.md#春节住院怎么换班)
+
 [回家发现父母老了](aging.md) · [父母离异，两边都想我回去](two-homes.md) · [第一次和重组家庭过年](stages.md) · [不想磕头怎么说](../customs/choice.md)
 
 [失业、负债、落榜或刚分手](hard-year.md) · [亲人离世后的第一个春节](missing.md) · [不想走亲戚，怎么拒绝免费帮忙](relatives.md) · [给父母多少钱，兄弟姐妹怎么分工](parents.md)

@@ -153,7 +153,7 @@ spring-festival-action-guide/
 ## 为什么选这套工具
 
 - **写作门槛低。** 正文用标准 Markdown 标题、表格、引用、任务列表和相对链接。Vue 只承担网页交互。根目录贡献指南和网站投稿页共享一份正文。
-- **查找方便。** [VitePress 本地搜索](https://vitepress.dev/zh/reference/default-theme-search)在浏览器内查询索引。索引按连续中文双字切分。查询时归并常见口语，允许部分词匹配，优先匹配标题和多个词，不需要单独配置检索服务。
+- **查找方便。** [VitePress 本地搜索](https://vitepress.dev/zh/reference/default-theme-search)在浏览器内查询索引。索引按连续中文双字切分。高频口语问题在 `config.mjs` 的 `indexTerms` 中指向具体小节，修改相关标题时同步检查 `routes` 和 `scripts/check.mjs` 的搜索样例。其他查询允许部分词匹配，优先匹配标题和多个词。
 - **适合一起维护。** 目前是一本以中文为主、持续更新的手册。VitePress 已能覆盖目录、搜索和少量交互。后续若要同时维护多个历史版本，可再评估 [Docusaurus 版本管理](https://docusaurus.io/docs/versioning)。团队已有 Python 文档流程时，[MkDocs](https://www.mkdocs.org/) 也是备选。
 - **构建与托管分开。** Actions 运行构建，Pages 只托管生成的静态文件。发布流程见 [VitePress 部署指南](https://vitepress.dev/zh/guide/deploy) 和 [GitHub Pages 自定义工作流](https://docs.github.com/zh/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)。
 
@@ -180,6 +180,7 @@ npm run docs:preview
 ### 在线和离线共用一份内容
 
 - `npm run check`、`npm run docs:build` 和 `npm run docs:offline` 都会生成 `delivery/spring-festival-action-guide.html`，并将同一份文件放进网站构建目录。正式站首页有「下载离线版」，开发服务器下请先构建，再运行 `npm run docs:preview` 测试下载。
+- 清单按年份和页面保存在浏览器本地，网页和离线版共用 `docs/.vitepress/theme/checks.js`。新年度换存储键前缀，并更新离线版年份。
 - 离线版包含正文、图标、插图、原生折叠谜底和饭桌交互。用支持脚本的浏览器打开，可用「在页面中查找」检索全书。外部资料需要联网。某些文件预览器会限制脚本，遇到无法切换话术时，改用浏览器打开，或者直接翻正文。
 - 新增饭桌问答时同步 `docs/.vitepress/theme/replies.js` 中的当面被问的问题和 `docs/social/index.md` 的速查表。首页前五题还需同步 README。回答只在相应文章的独立引用行里维护。年度更新时检查 `calendar.md` 的日期、首页日历链接文字、侧栏和搜索示例。如预售期调整，请重新核算每一行提醒日期。
 - 需要到期提示的时间可写成 `<span data-until="2027-02-04T22:00+08:00" data-past="原定时段已过">2027 年 2 月 4 日 22 点收市</span>`。到指定时刻开始显示提示。只知道最后一天时，取当地次日零点，写明活动当天的时区偏移。更新活动总表时，同步更新地方页。GitHub 和禁用脚本的浏览器只显示原文，请始终在正文写清年份。

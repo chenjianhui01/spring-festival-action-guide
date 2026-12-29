@@ -3,9 +3,10 @@ const questions = [...document.querySelectorAll('.questions button')]
 const stages = [...document.querySelectorAll('.stages button')]
 const speech = select('.response blockquote')
 const copy = select('.tools button')
-let current = 0
+let current = 0, tone = 0
 function show(index, stage) {
   current = index
+  tone = stage
   const topic = topics[index]
   questions.forEach((b, i) => b.setAttribute('aria-pressed', String(i === index)))
   stages.forEach((b, i) => b.setAttribute('aria-pressed', String(i === stage)))
@@ -20,7 +21,7 @@ toggle.onclick = () => {
   toggle.setAttribute('aria-expanded', String(expanded))
   toggle.textContent = expanded ? '收起话题 −' : '全部 ' + topics.length + ' 题 ＋'
 }
-questions.forEach((button, index) => button.onclick = () => show(index, 0))
+questions.forEach((button, index) => button.onclick = () => show(index, tone))
 stages.forEach((button, index) => button.onclick = () => show(current, index))
 copy.onclick = async () => {
   const text = speech.textContent

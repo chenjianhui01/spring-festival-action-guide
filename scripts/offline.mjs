@@ -2,6 +2,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { answers, chapters, contribute } from '../docs/.vitepress/guide.mjs'
 import { markPastDates } from '../docs/.vitepress/theme/dates.js'
+import { setupChecks } from '../docs/.vitepress/theme/checks.js'
 import config from '../docs/.vitepress/config.mjs'
 
 const dist = 'docs/.vitepress/dist/'
@@ -40,10 +41,14 @@ const html = [
   '<body id="start"><header class="bar"><nav aria-label="离线导航">',
   '<a class="brand" href="#start"><img width="26" height="26" src="' + svg('mark') + '" alt="">春节行动指南</a>',
   '<a href="#quick-title">饭桌急用</a><a href="#guide-title">目录</a>',
-  '</nav></header><main><div class="festival">', cover, '</div>',
+  '</nav></header><main>',
+  '<p class="note">2027 春节离线版 · 生成于 ' + new Date().toLocaleDateString('zh-CN', { timeZone: 'Asia/Shanghai' }) +
+    '（北京时间）<br>文件不会自动更新。出发前请联网复核车票、门诊和活动安排。<a href="https://chenjianhui01.github.io/spring-festival-action-guide/">查看最新版</a></p>',
+  '<div class="festival">', cover, '</div>',
   '<p class="note">离线版 · 可用浏览器「在页面中查找」搜索全书，外部资料需要联网。<br>《春节行动指南》贡献者 · <a href="https://github.com/chenjianhui01/spring-festival-action-guide">查看更新</a> · <a href="https://github.com/chenjianhui01/spring-festival-action-guide/blob/main/LICENSE.md">原创内容 CC BY-SA 4.0，代码 MIT</a></p>',
   articles, '</main><script>',
   'const topics = ' + JSON.stringify(snippets).replaceAll('<','\\u003c'),
+  setupChecks.toString(), "document.querySelectorAll('article.leaf').forEach(page => setupChecks(page, page.id));",
   markPastDates.toString(),
   "markPastDates(); setInterval(markPastDates, 60000); window.addEventListener('pageshow', markPastDates);",
   read('scripts/offline-client.js'), '</script></body></html>'

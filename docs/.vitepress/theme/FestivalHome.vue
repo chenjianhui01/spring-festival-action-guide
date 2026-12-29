@@ -8,7 +8,7 @@ const topics = readReplies(slug => files['../../social/' + slug + '.md'])
 
 const chapters = [
   { path: 'homecoming', name: '返乡攻略', text: '买得到票，也赶得上最后一班车',
-    links: [['买票避坑', 'channels'], ['候补', 'tickets'], ['退改签', 'changes'], ['行李', 'packing'], ['回村', 'last-mile'], ['就医', 'care'], ['宠物', 'pets'], ['堵车', 'driving'], ['事故报警', 'accident'], ['消费避坑', 'spending'], ['节后重启', 'after-holiday']] },
+    links: [['买票避坑', 'channels'], ['候补', 'tickets'], ['退改签', 'changes'], ['坐过站', 'station#坐过站或上错车'], ['行李', 'packing'], ['回村', 'last-mile'], ['就医', 'care'], ['宠物', 'pets'], ['堵车', 'driving'], ['事故报警', 'accident'], ['消费避坑', 'spending'], ['节后重启', 'after-holiday']] },
   { path: 'customs', name: '各地习俗', text: '认亲戚、说吉利话、尝家乡味',
     links: [['年俗日历', 'year'], ['亲戚称呼', 'kinship'], ['拜年话', 'greetings'], ['登门礼数', 'visiting'], ['磕头祭祖', 'choice'], ['地方年俗', '#选一站-跟着当地人过年']] },
   { path: 'social', name: '社交生存', text: '被问得太细，想怼就怼，想拒就拒',
@@ -17,7 +17,7 @@ const chapters = [
     links: [['年夜饭', 'dinner'], ['旅行', 'travel'], ['陪家人', 'once'], ['老照片', 'memory'], ['游戏', 'games'], ['灯谜', 'riddles'], ['识破赌局', 'gambling'], ['烟花安全', 'fireworks'], ['出租屋过年', 'rental'], ['值班', 'solo']] }
 ]
 function chapterUrl(folder, name = '') {
-  const suffix = name && !name.startsWith('#') ? name + '.html' : name
+  const suffix = name.replace(/^[^#]+/, '$&.html')
   return withBase('/' + folder + '/' + suffix)
 }
 
@@ -30,7 +30,7 @@ const topic = computed(() => topics[selected.value])
 const reply = computed(() => topic.value.replies[stage.value])
 const copyState = ref('')
 const speech = ref(null)
-function choose(index, step = 0) {
+function choose(index, step = stage.value) {
   selected.value = index
   stage.value = step
   copyState.value = ''
@@ -72,6 +72,7 @@ async function copyReply() {
     </section>
     <nav class="urgent" aria-label="紧急情况">
       <strong>紧急情况</strong>
+      <a :href="chapterUrl('homecoming', 'care')">紧急就医</a>
       <a :href="chapterUrl('homecoming', 'accident')">车祸事故</a>
       <a :href="chapterUrl('homecoming', 'scams') + '#已经转了-先做哪几件事'">被骗止付</a>
       <a :href="chapterUrl('homecoming', 'station') + '#手机丢了-先护住账户'">手机丢失</a>
@@ -120,13 +121,13 @@ async function copyReply() {
       </div>
       <nav aria-label="按处境查找">
         <a :href="chapterUrl('homecoming')">回老家</a>
-        <a :href="chapterUrl('social', 'meet-family')">带对象回家</a>
-        <a :href="withBase('/customs/')">2027 地方活动公告</a>
-        <a :href="chapterUrl('customs', 'visiting')">去对方家</a>
+        <a :href="chapterUrl('social', 'meet-family') + '#带对象回家的人先做什么'">带对象回家</a>
+        <a :href="withBase('/customs/')"><span data-until="2027-02-22T00:00+08:00" data-past="往年">2027 地方活动公告</span></a>
+        <a :href="chapterUrl('social', 'meet-family')">去对象家</a>
         <a :href="chapterUrl('homecoming', 'reverse')">接父母来</a>
         <a :href="chapterUrl('fun', 'rental')">独自留城</a>
         <a :href="chapterUrl('social', 'holiday-work')">值班加班</a>
-        <a :href="chapterUrl('social', 'hard-year')">不想回家</a>
+        <a :href="chapterUrl('fun', 'rental') + '#今年不想回家'">不想回家</a>
         <a :href="chapterUrl('homecoming', 'spending')">消费避坑</a>
       </nav>
     </section>

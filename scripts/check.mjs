@@ -124,6 +124,15 @@ async function checkSearch() {
     searchOptions: { prefix: true, ...searchOptions }, ...options
   })
   const tests = {
+    被狗咬了: 'care', 小孩发烧: 'care', 过年回家堵车: 'driving', 被催生怎么办: 'children',
+    新能源车追尾: 'accident', 聚会喝醉了: 'toasts', 红包诈骗: 'scams', 年夜饭菜单: 'dinner',
+    过年不想回家: 'rental', 坐过站: 'station', 快递停运: 'care', 买短乘长: 'channels',
+    亲戚催婚怎么办: 'relationships', 婴儿车: 'family', 老人突然说不清话: 'care',
+    同伴没上车: 'station', 车站走散: 'station', 住院陪护: 'aging', 兄弟姐妹分担: 'parents',
+    父母替我答应了: 'ties', 压岁钱要上交吗: 'return-gifts', 节后账单: 'after-holiday',
+    回到出租屋失落: 'after-holiday', 带对象回家: 'meet-family', 退票诈骗: 'scams',
+    喝多了怎么办: 'toasts', 孩子走散了: 'outing', 一个人过年: 'rental', 想自己过年: 'rental',
+    紧急就医: 'care', 烫伤: 'care', 列车停运: 'changes', 过年回家堵车追尾: 'accident',
     被骗了怎么办: 'scams', 丢手机: 'station', 不想喝酒: 'toasts', 过年回谁家: 'visits',
     夫妻结婚之后回哪家过年: 'visits', 不回家过年: 'rental', 春节加班费: 'holiday-work',
     抢不到票: 'tickets', 车祸怎么办: 'accident', 手机丢了: 'station', 回谁家: 'visits',
@@ -140,7 +149,11 @@ async function checkSearch() {
     失业回家: 'hard-year', 亲人离世: 'missing', 普宁英歌: 'puning', 打树花: 'yuxian'
   }
   for (const [query, article] of Object.entries(tests)) {
-    const first = db.search(query)[0]?.id
+    const results = db.search(query)
+    const first = results[0]?.id
+    if (options.tokenize(query)[0]?.startsWith('@')) {
+      verify(results.length === 1, '精确场景应有唯一目标小节 ' + query + ' ' + results.map(r => r.id))
+    }
     verify(first?.split('#')[0].endsWith('/' + article + '.html'), '搜索「' + query + '」首条不符 ' + first)
   }
   console.log('搜索首条结果已核对 ' + Object.keys(tests).length + ' 组。')
