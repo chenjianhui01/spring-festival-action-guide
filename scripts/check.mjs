@@ -132,6 +132,11 @@ async function checkSearch() {
     借车: 'car', 不想参加同学会: 'reunion', 见家长: 'meet-family', 和爸妈吵架: 'conflict',
     被连续追问: 'pushback', 接爸妈来过年: 'reverse', 回村: 'last-mile', 充电排队: 'ev',
     大雪封路: 'snow', 带猫回家: 'pets', 离家检查: 'leaving', 春节看病: 'care', 带父母旅游: 'travel',
+    '2027': 'calendar', 紧急止付: 'scams', 改口: 'stages', 不会说家乡话: 'choice', 帮爸妈查扣费: 'aging',
+    父母离异过年回谁家: 'two-homes', 重组家庭: 'stages', 爸妈老了: 'aging',
+    一年只回家一次: 'once', 整理老照片: 'memory', 不想磕头: 'choice', 祭祖: 'choice',
+    花饽饽: 'wendeng', 蔡甸: 'caidian', 塔骨: 'changle', 板凳龙: 'pujiang', 石邮: 'nanfeng',
+    悉尼: 'sydney', 旧金山: 'san-francisco',
     失业回家: 'hard-year', 亲人离世: 'missing', 普宁英歌: 'puning', 打树花: 'yuxian'
   }
   for (const [query, article] of Object.entries(tests)) {

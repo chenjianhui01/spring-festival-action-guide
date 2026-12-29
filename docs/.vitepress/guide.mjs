@@ -55,6 +55,7 @@ export const chapters = [
     ['kinship', '亲戚怎么叫'],
     ['greetings', '进门拜年与回信'],
     ['visiting', '做客与禁忌'],
+    ['choice', '拜年、祭祖与习俗分歧'],
     ...places.map(([slug, text]) => ['places/' + slug, text])
   ]),
   group('social', '社交生存', [
@@ -69,6 +70,9 @@ export const chapters = [
     ['distance', '断亲与选择性走动'],
     ['car', '借车与顺路带人'],
     ['parents', '父母红包和照护分工'],
+    ['aging', '发现父母老了'],
+    ['two-homes', '父母离异后去哪家'],
+    ['stages', '离婚、再婚和重组家庭'],
     ['ties', '人情世故与边界'],
     ['salary', '工资和年终奖'],
     ['relationships', '催婚和相亲'],
@@ -100,6 +104,8 @@ export const chapters = [
     ['dinner', '八人家宴与订桌'],
     ['leftovers', '留饭、收菜与忌口'],
     ['icebreakers', '聚会破冰'],
+    ['once', '一年回家一次的 30 件小事'],
+    ['memory', '老照片与家乡话'],
     ['games', '九种家庭游戏'],
     ['gambling', '春节赌博骗局与拒赌'],
     ['fireworks', '烟花爆竹与禁放'],

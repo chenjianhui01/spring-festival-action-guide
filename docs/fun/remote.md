@@ -41,4 +41,4 @@
 
 下一回照这张表做给对方看。菜做得像不像放一边，至少又有个很好的理由打电话了。
 
-[拜年话怎么开口](../customs/greetings.md) · [老照片侦探社](games.md#老照片侦探社) · [一个人过年](solo.md)
+[拜年话怎么开口](../customs/greetings.md) · [给家里录一段乡音](memory.md) · [老照片侦探社](games.md#老照片侦探社) · [一个人过年](solo.md)

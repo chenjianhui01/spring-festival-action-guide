@@ -51,23 +51,31 @@ spring-festival-action-guide/
 │   │   ├── kinship.md                亲戚怎么叫
 │   │   ├── greetings.md              进门拜年与回信
 │   │   ├── visiting.md               做客与禁忌
+│   │   ├── choice.md                 拜年、祭祖与习俗分歧
 │   │   └── places/                   地方年俗，每个地点一页
 │   │       ├── beijing.md            北京 · 逛地坛庙会
+│   │       ├── caidian.md            湖北武汉蔡甸 · 炸圆子、摊豆丝、煨藕汤
+│   │       ├── changle.md            福建福州长乐 · 第一次看游神和塔骨
 │   │       ├── chengdu.md            成都 · 正月初七，人日游草堂
 │   │       ├── guangzhou.md          广州 · 过年前行花街
 │   │       ├── harbin.md             哈尔滨 · 冻梨要先「缓一缓」
 │   │       ├── hong-kong.md          香港大埔 · 林村许愿，认清三处地方
 │   │       ├── kaifeng.md            河南开封 · 在朱仙镇年画里找一对门神
+│   │       ├── nanfeng.md            江西抚州南丰 · 石邮村的跳傩
 │   │       ├── nanjing.md            南京 · 秦淮看灯，带一盏回家
-│   │       ├── puning.md             广东普宁 · 看英歌
+│   │       ├── pujiang.md            浙江金华浦江 · 板凳怎么连成一条龙
+│   │       ├── puning.md             广东普宁 · 锣鼓响起看英歌
 │   │       ├── quanzhou.md           福建泉州 · 年兜蒸碗糕
+│   │       ├── san-francisco.md      美国旧金山 · 唐人街新春巡游
 │   │       ├── shanghai.md           上海 · 从四喜烤麸到八宝饭
 │   │       ├── shantou.md            广东汕头 · 桃形的红桃粿是甜的吗
 │   │       ├── singapore.md          新加坡 · 大家一起捞鱼生
 │   │       ├── suide.md              陕西绥德 · 看秧歌先找伞头
+│   │       ├── sydney.md             澳大利亚悉尼 · 在夏天的禧市过年
 │   │       ├── taipei.md             台北 · 迪化街办年货
 │   │       ├── tianjin.md            天津 · 除夕包一顿素饺子
 │   │       ├── vancouver.md          加拿大温哥华 · 在华埠看新春大游行
+│   │       ├── wendeng.md            山东威海文登 · 过年蒸花饽饽
 │   │       └── yuxian.md             河北蔚县 · 暖泉元宵看打树花
 │   ├── social/                       03 社交生存
 │   │   ├── index.md                  饭桌急用
@@ -81,6 +89,9 @@ spring-festival-action-guide/
 │   │   ├── distance.md               断亲与选择性走动
 │   │   ├── car.md                    借车与顺路带人
 │   │   ├── parents.md                父母红包和照护分工
+│   │   ├── aging.md                  发现父母老了
+│   │   ├── two-homes.md              父母离异后去哪家
+│   │   ├── stages.md                 离婚、再婚和重组家庭
 │   │   ├── ties.md                   人情世故与边界
 │   │   ├── salary.md                 工资和年终奖
 │   │   ├── relationships.md          催婚和相亲
@@ -111,6 +122,8 @@ spring-festival-action-guide/
 │   │   ├── dinner.md                 八人家宴与订桌
 │   │   ├── leftovers.md              留饭、收菜与忌口
 │   │   ├── icebreakers.md            聚会破冰
+│   │   ├── once.md                   一年回家一次的 30 件小事
+│   │   ├── memory.md                 老照片与家乡话
 │   │   ├── games.md                  九种家庭游戏
 │   │   ├── gambling.md               春节赌博骗局与拒赌
 │   │   ├── fireworks.md              烟花爆竹与禁放

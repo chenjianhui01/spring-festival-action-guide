@@ -40,4 +40,4 @@
 
 「今天这顿饭吃得太香了。我们趁天还早先回去，您别送，到了给您发个消息。」答应报平安，记得到家就发。
 
-[进门前查一次称呼](kinship.md) · [给不同的人拜年](greetings.md) · [看看红包怎么给](../social/red-envelopes.md) · [回到年俗地图](index.md)
+[不愿参加某个仪式](choice.md) · [进门前查一次称呼](kinship.md) · [给不同的人拜年](greetings.md) · [看看红包怎么给](../social/red-envelopes.md) · [回到年俗地图](index.md)
