@@ -5,12 +5,12 @@
 | 第一次 | 今天先做 | 碰到变化再看 |
 | --- | --- | --- |
 | 工作后回家 | [问清爸妈还发不发原来那份红包](../social/first-pay.md) | [给父母的钱不够怎么办](../social/parents.md) |
-| 带对象回家 | [先约好谁接婚期、收入这些问题](../social/relationships.md) | [不想留宿](../social/hosting.md) |
+| 带对象回家 | [先约好谁接婚期、收入这些问题](../social/meet-family.md) | [不想留宿](../social/hosting.md) |
 | 去对象父母家 | [打听称呼、忌口和到家时间](../customs/visiting.md) | [礼盒买多了](../social/gifts.md) |
 | 婚后安排除夕 | [各说最想陪谁吃哪顿饭](../social/visits.md) | [顾不过来，谁能接手](../social/parents.md) |
 | 带宝宝回老家 | [核对证件、座位和接送](family.md) | [把换洗用品放在两人都找得到的地方](packing.md) |
 | 自己张罗年夜饭 | [问人数、过敏和到家时间](../fun/dinner.md) | [晚到怎么留饭](../fun/leftovers.md) |
-| 接父母来过年 | [把站名、出口和接站人写成纸条](family.md) | [接站前手机丢了](station.md#手机丢了先护住账户) |
+| 接父母来过年 | [把站名、出口和接站人写成纸条](family.md) | [只有一张床怎么住](reverse.md) |
 | 长途自驾 | [找休息点、备选路线和能换班的人](driving.md) | [车在路上动不了](accident.md) |
 | 独自在外地过年 | [先确认初一早饭哪儿买](../fun/solo.md) | [出租屋里过个舒服的年](../fun/rental.md) |
 | 决定不回家 | [趁家里没替你订票先开口](../fun/rental.md) | [怕家里人追问近况](../social/hard-year.md) |

@@ -48,4 +48,4 @@
 
 [证件临时出状况](station.md) · [全家乘车倒推换乘时间](transit.md) · [轻松半日游](../fun/outing.md)
 
-[第一次带娃回家或接父母来](firsts.md)
+[反向过年](reverse.md) · [异地就医](care.md) · [第一次带娃回家或接父母来](firsts.md)

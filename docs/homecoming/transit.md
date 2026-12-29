@@ -37,4 +37,4 @@
 
 查询入口包括[铁路 12306](https://www.12306.cn/)、[公共航空运输旅客服务管理规定](https://xxgk.mot.gov.cn/gz/202112/t20211221_3632206.html)和[交通运输部等部门的道路客运安全规范](https://xxgk.mot.gov.cn/2020/jigou/ysfws/202311/t20231123_3952565.html)。
 
-[航变和行李异常](flight.md) · [陪长辈、带儿童](family.md) · [复查随身行李](packing.md) · [复制接站消息](index.md#直接发给接站的人)
+[从车站回村](last-mile.md) · [航变和行李异常](flight.md) · [陪长辈、带儿童](family.md) · [复查随身行李](packing.md) · [复制接站消息](index.md#直接发给接站的人)

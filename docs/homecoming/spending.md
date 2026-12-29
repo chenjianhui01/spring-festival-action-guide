@@ -43,4 +43,4 @@
 
 普通消费纠纷先找商家或平台，协商不成可拨 **12315** 或向当地消协反映。[三省消费者组织春节提示](https://amr.hunan.gov.cn/amr/ztx/qxcpzh/aqbz/202602/t20260210_33914137.html)　若对方让你共享屏幕、先交解冻费才能退款，立即转看[春节反诈与紧急止付](scams.md#已经转了先做哪几件事)。
 
-[返乡预算](budget.md) · [聚餐分账](../social/dinner-bill.md) · [亲戚推投资怎么拒绝](../social/relatives.md)
+[托运还是寄养](pets.md) · [返乡预算](budget.md) · [聚餐分账](../social/dinner-bill.md) · [亲戚推投资怎么拒绝](../social/relatives.md)

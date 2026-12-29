@@ -42,4 +42,4 @@
 
 **同桌帮一句**　「咱们给人家留点空间。说起照片，家里那张老全家福是谁拍的？」
 
-[第一次去对方家做客](../customs/visiting.md) · [被问到生孩子](children.md) · [返回饭桌速查](index.md)
+[见家长前两个人怎么商量](meet-family.md) · [第一次去对方家做客](../customs/visiting.md) · [被问到生孩子](children.md) · [返回饭桌速查](index.md)

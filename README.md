@@ -10,12 +10,15 @@
 
 ## 现在就要用
 
-**遇到紧急情况**　[车祸与报警](docs/homecoming/accident.md) · [被骗后止付](docs/homecoming/scams.md#已经转了先做哪几件事) · [手机丢失](docs/homecoming/station.md#手机丢了先护住账户) · [孩子走失](docs/fun/outing.md#走散了先分清两种情况) · [喝完酒叫不醒](docs/social/toasts.md#有人喝完叫不醒别等他自己醒)
+**遇到紧急情况**　[急救与节日就医](docs/homecoming/care.md) · [车祸与报警](docs/homecoming/accident.md) · [被骗后止付](docs/homecoming/scams.md#已经转了先做哪几件事) · [手机丢失](docs/homecoming/station.md#手机丢了先护住账户) · [孩子走失](docs/fun/outing.md#走散了先分清两种情况) · [喝完酒叫不醒](docs/social/toasts.md#有人喝完叫不醒别等他自己醒)
 
 | 今年怎么过 | 先翻这里 |
 | --- | --- |
 | 准备出发 | [2027 放假与购票日历](docs/homecoming/calendar.md) · [买票避坑](docs/homecoming/channels.md) · [候补](docs/homecoming/tickets.md) · [高速堵车](docs/homecoming/driving.md#堵车时怎么等) |
 | 第一次这样过年 | [带对象回家、带宝宝出行、接父母来等十种情况](docs/homecoming/firsts.md) · [婚后回哪家](docs/social/visits.md) |
+| 出门前和路上 | [离家检查](docs/homecoming/leaving.md) · [宠物](docs/homecoming/pets.md) · [充电排队](docs/homecoming/ev.md) · [冰雪封路](docs/homecoming/snow.md) · [车站回村](docs/homecoming/last-mile.md) |
+| 团聚有分歧 | [见家长](docs/social/meet-family.md) · [接父母来](docs/homecoming/reverse.md) · [和父母吵架](docs/social/conflict.md) · [今年少走几家](docs/social/distance.md) · [一起旅行](docs/fun/travel.md) |
+| 饭桌不想接招 | [连续追问](docs/social/pushback.md) · [亲戚借车](docs/social/car.md) · [同学会](docs/social/reunion.md) |
 | 花钱前拿不准 | [酒店、租车、年夜饭和寄养](docs/homecoming/spending.md) · [红包回礼](docs/social/return-gifts.md) · [给父母多少钱](docs/social/parents.md) |
 | 亲戚开口求帮忙 | [免费帮忙与人情](docs/social/relatives.md) · [借钱](docs/social/loans.md) · [托关系](docs/social/connections.md) · [借卡风险](docs/homecoming/scams.md#亲戚借卡代收或帮忙走流水) |
 | 一起过年 | [年夜饭](docs/fun/dinner.md) · [谁买单](docs/social/dinner-bill.md) · [拒绝赌局](docs/fun/gambling.md) · [烟花安全](docs/fun/fireworks.md) |
@@ -34,18 +37,18 @@
 | [「不喝就是不给我面子？」](docs/social/toasts.md) | 「我喝茶就扫兴，您逼人喝酒倒挺助兴？」 | 「我不喝。别给我倒，也别让别人替我喝。」 |
 | [「人家都包那么多，你怎么才给这点？」](docs/social/red-envelopes.md) | 「嫌少您可以添，别拿我的钱包给您撑面子。」 | 「我按自己的预算给，不跟别人比。」 |
 
-[查看全部 20 题](docs/social/index.md) · [网页切换和复制 60 种回答](https://chenjianhui01.github.io/spring-festival-action-guide/#quick-title) · [刚才说重了怎么收场](docs/social/ties.md)
+[查看全部 25 题](docs/social/index.md) · [网页切换和复制 75 种回答](https://chenjianhui01.github.io/spring-festival-action-guide/#quick-title) · [刚才说重了怎么收场](docs/social/ties.md)
 
 ## 目录导航 · Table of Contents
 
-四篇共 **83 页**，含每篇的入口页。每一篇都从「你遇到了什么」开始，整本手册不用从头读。
+四篇共 **97 页**，含每篇的入口页。每一篇都从「你遇到了什么」开始，整本手册不用从头读。
 
 | 篇章 | 值得收藏的几页 |
 | --- | --- |
-| [01 返乡攻略 · 18 页](docs/homecoming/index.md) | [十种第一次](docs/homecoming/firsts.md) · [行李清单](docs/homecoming/packing.md) · [长途自驾](docs/homecoming/driving.md) · [换乘时间倒推](docs/homecoming/transit.md) · [买错票怎么改](docs/homecoming/changes.md) · [春节反诈](docs/homecoming/scams.md) · [节后重启](docs/homecoming/after-holiday.md) |
+| [01 返乡攻略 · 25 页](docs/homecoming/index.md) | [十种第一次](docs/homecoming/firsts.md) · [行李清单](docs/homecoming/packing.md) · [长途自驾](docs/homecoming/driving.md) · [换乘时间倒推](docs/homecoming/transit.md) · [买错票怎么改](docs/homecoming/changes.md) · [春节反诈](docs/homecoming/scams.md) · [节后重启](docs/homecoming/after-holiday.md) |
 | [02 各地习俗 · 22 页](docs/customs/index.md) | [普宁英歌](docs/customs/places/puning.md) · [蔚县打树花](docs/customs/places/yuxian.md) · [从腊八到元宵](docs/customs/year.md) · [北京庙会](docs/customs/places/beijing.md) · [汕头红桃粿](docs/customs/places/shantou.md) · [新加坡捞鱼生](docs/customs/places/singapore.md) · [温哥华新春大游行](docs/customs/places/vancouver.md) |
-| [03 社交生存 · 30 页](docs/social/index.md) | [替伴侣解围](docs/social/children.md) · [劝酒与散席](docs/social/toasts.md) · [红包预算](docs/social/red-envelopes.md) · [两家都想吃除夕饭](docs/social/visits.md) · [春节值班与加班](docs/social/holiday-work.md) · [晒娃和转发](docs/social/photos.md) |
-| [04 休闲娱乐 · 13 页](docs/fun/index.md) | [9 种家庭游戏](docs/fun/games.md) · [春节赌博骗局](docs/fun/gambling.md) · [烟花爆竹与禁放](docs/fun/fireworks.md) · [18 道灯谜](docs/fun/riddles.md) · [家庭春晚](docs/fun/party.md) · [半日出游](docs/fun/outing.md) |
+| [03 社交生存 · 36 页](docs/social/index.md) | [替伴侣解围](docs/social/children.md) · [劝酒与散席](docs/social/toasts.md) · [红包预算](docs/social/red-envelopes.md) · [两家都想吃除夕饭](docs/social/visits.md) · [春节值班与加班](docs/social/holiday-work.md) · [晒娃和转发](docs/social/photos.md) |
+| [04 休闲娱乐 · 14 页](docs/fun/index.md) | [9 种家庭游戏](docs/fun/games.md) · [春节赌博骗局](docs/fun/gambling.md) · [烟花爆竹与禁放](docs/fun/fireworks.md) · [18 道灯谜](docs/fun/riddles.md) · [家庭春晚](docs/fun/party.md) · [半日出游](docs/fun/outing.md) |
 | [一起写](CONTRIBUTING.md) | [投稿示例和流程](CONTRIBUTING.md) · [完整目录、检查与网站部署](DEPLOYMENT.md) |
 
 ## 快速开始
@@ -66,7 +69,7 @@
 
 ## 项目进度
 
-已整理 17 地年俗、20 个饭桌问题和 60 种答法。首页已增加五个急用入口，口语搜索、手机排版与离线阅读已复测。2026 年 12 月 29 日已复核春运资料和地方活动，补充两则预约经历。下一步查学生及务工人员预约窗口、各地票务和临时交通通知。
+已整理 17 地年俗、25 个饭桌问题和 75 种答法。首页已增加五个急用入口，口语搜索、手机排版与离线阅读已复测。2026 年 12 月 29 日已复核春运资料和地方活动，补充两则预约经历。本轮新增 14 个专题，涵盖家庭关系、返乡接驳和节日生活。下一步按当年公告复核末班车、门诊和宠物托运安排。
 
 [取材记录](SOURCES.md) · [外部指南与署名](REFERENCES.md) · [更新记录](CHANGELOG.md) · [下一步和年度复核](ROADMAP.md)
 

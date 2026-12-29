@@ -35,4 +35,4 @@
 
 **暖心提示**　过年回去，问一句平时照顾家里最多的人「你最想把哪半天留给自己？」答应了就按时到，别让对方一边休息一边接十个电话。
 
-[人情预算](../homecoming/budget.md) · [兄弟姐妹孩子数不同](return-gifts.md) · [父母的旧人情](relatives.md)
+[和爸妈住一起闹矛盾](conflict.md) · [人情预算](../homecoming/budget.md) · [兄弟姐妹孩子数不同](return-gifts.md) · [父母的旧人情](relatives.md)

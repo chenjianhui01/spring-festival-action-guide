@@ -75,4 +75,4 @@
 
 [散席时怎么拒酒](../social/toasts.md) · [返回返乡篇](index.md)
 
-[租车验车与押金](spending.md)
+[充电排队](ev.md) · [冰雪封路](snow.md) · [顺路带人](../social/car.md) · [租车验车与押金](spending.md)

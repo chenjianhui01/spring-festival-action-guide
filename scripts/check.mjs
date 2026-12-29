@@ -128,7 +128,10 @@ async function checkSearch() {
     夫妻结婚之后回哪家过年: 'visits', 不回家过年: 'rental', 春节加班费: 'holiday-work',
     抢不到票: 'tickets', 车祸怎么办: 'accident', 手机丢了: 'station', 回谁家: 'visits',
     被催婚: 'relationships', 抢票: 'tickets', 初一加班: 'holiday-work', 喝多了: 'toasts',
-    孩子走失: 'outing', 寄养: 'spending', 给父母多少钱: 'parents', 断亲: 'relatives',
+    孩子走失: 'outing', 寄养: 'spending', 给父母多少钱: 'parents', 断亲: 'distance',
+    借车: 'car', 不想参加同学会: 'reunion', 见家长: 'meet-family', 和爸妈吵架: 'conflict',
+    被连续追问: 'pushback', 接爸妈来过年: 'reverse', 回村: 'last-mile', 充电排队: 'ev',
+    大雪封路: 'snow', 带猫回家: 'pets', 离家检查: 'leaving', 春节看病: 'care', 带父母旅游: 'travel',
     失业回家: 'hard-year', 亲人离世: 'missing', 普宁英歌: 'puning', 打树花: 'yuxian'
   }
   for (const [query, article] of Object.entries(tests)) {

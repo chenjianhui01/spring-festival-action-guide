@@ -57,4 +57,4 @@
 
 [有人想来借住，怎么婉拒](../social/hosting.md) · [留校、值班和夜班](solo.md) · [视频拜年](remote.md) · [临时改成回家，去哪买票](../homecoming/channels.md)
 
-[家里少了一个人，想怎么过](../social/missing.md) · [上门维修怎么问价](../homecoming/spending.md)
+[春节生活服务](../homecoming/care.md#生活服务) · [家里少了一个人，想怎么过](../social/missing.md) · [上门维修怎么问价](../homecoming/spending.md)
