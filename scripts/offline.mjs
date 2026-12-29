@@ -1,6 +1,7 @@
 // 将静态预渲染正文按阅读顺序合并。内容、插图、样式和饭桌回答都取自同一批源文件。
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { answers, chapters, contribute } from '../docs/.vitepress/guide.mjs'
+import { markPastDates } from '../docs/.vitepress/theme/dates.js'
 import config from '../docs/.vitepress/config.mjs'
 
 const dist = 'docs/.vitepress/dist/'
@@ -43,6 +44,8 @@ const html = [
   '<p class="note">离线版 · 可用浏览器「在页面中查找」搜索全书，外部资料需要联网。<br>《春节行动指南》贡献者 · <a href="https://github.com/chenjianhui01/spring-festival-action-guide">查看更新</a> · <a href="https://github.com/chenjianhui01/spring-festival-action-guide/blob/main/LICENSE.md">原创内容 CC BY-SA 4.0，代码 MIT</a></p>',
   articles, '</main><script>',
   'const topics = ' + JSON.stringify(snippets).replaceAll('<','\\u003c'),
+  markPastDates.toString(),
+  "markPastDates(); setInterval(markPastDates, 60000); window.addEventListener('pageshow', markPastDates);",
   read('scripts/offline-client.js'), '</script></body></html>'
 ].join('\n')
 

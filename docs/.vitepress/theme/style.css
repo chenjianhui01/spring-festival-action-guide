@@ -371,3 +371,5 @@ a:focus-visible, button:focus-visible {
   .vp-doc .wide-table td::before { content: attr(data-heading); color: #735341; font-size: 13px; font-weight: 600; }
   .vp-doc .wide-table td:first-child { font-weight: 650; background: #faedda; }
 }
+
+.past-label { color: #9b321e; font-size: .92em; font-weight: 700; }

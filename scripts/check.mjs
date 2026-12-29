@@ -88,6 +88,13 @@ function checkSite() {
   let checked = 0
   for (const file of html) {
     const src = read(dist + file)
+    for (const [tag] of src.matchAll(/<span\b[^>]*\bdata-until=[^>]*>/g)) {
+      const value = tag.match(/data-until="([^"]+)"/)?.[1] || ''
+      const date = new Date(value.slice(0, 10))
+      verify(/^\d{4}-\d\d-\d\dT(?:[01]\d|2[0-3]):[0-5]\d[+-]\d\d:\d\d$/.test(value)
+        && Number.isFinite(Date.parse(value)) && date.toISOString().startsWith(value.slice(0, 10))
+        && /data-past="[^"]+"/.test(tag), file + ' 到期时间、时区或过期提示有误 ' + tag)
+    }
     for (const [, href] of src.matchAll(/<(?:a|img|script|link)\b[^>]*?\s(?:href|src)="([^"]+)"/g)) {
       const url = here(base + file, href)
       if (url.origin !== origin) continue

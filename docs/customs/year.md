@@ -1,6 +1,6 @@
 # 从腊八到元宵 · 哪天做什么
 
-**先看家里定下的饭点，再看这张日历。** 下表把 2027 年的公历日期和一些地方的做法放在一起。民俗的时间跨度比假期长，表里有活动的那天未必放假。公历换算见[香港天文台 2027 年历](https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/2027.pdf)，调休另见[返乡日历](../homecoming/calendar.md)。
+**先看家里定下的饭点，再看这张日历。** 下表把<span data-until="2027-02-21T00:00+08:00" data-past="往年日历">2027 年的公历日期</span>和一些地方的做法放在一起。民俗的时间跨度比假期长，表里有活动的那天未必放假。公历换算见[香港天文台 2027 年历](https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/2027.pdf)，调休另见[返乡日历](../homecoming/calendar.md)。
 
 ## 把传统接到今天的日程里
 

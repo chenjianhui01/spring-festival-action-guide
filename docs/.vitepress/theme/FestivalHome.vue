@@ -63,7 +63,7 @@ async function copyReply() {
         <h1 id="book-title">春节<span>行动指南</span></h1>
         <p class="intro">从抢票回家到年夜饭，陪你过个自在年。</p>
         <div class="read-tools">
-          <a :href="chapterUrl('homecoming', 'calendar')">2027 放假与购票日历 <span aria-hidden="true">→</span></a>
+          <a :href="chapterUrl('homecoming', 'calendar')"><span data-until="2027-02-21T00:00+08:00" data-past="往年">2027 放假与购票日历</span> <span aria-hidden="true">→</span></a>
           <a v-if="canDownload" class="offline-download" download="spring-festival-action-guide.html"
             :href="withBase('/spring-festival-action-guide.html')" title="将整本手册保存为单个 HTML 文件">下载离线版 ↓</a>
         </div>
@@ -121,6 +121,7 @@ async function copyReply() {
       <nav aria-label="按处境查找">
         <a :href="chapterUrl('homecoming')">回老家</a>
         <a :href="chapterUrl('social', 'relationships')">带对象回家</a>
+        <a :href="withBase('/customs/')">2027 地方活动公告</a>
         <a :href="chapterUrl('customs', 'visiting')">去对方家</a>
         <a :href="chapterUrl('homecoming', 'family')">接父母来</a>
         <a :href="chapterUrl('fun', 'rental')">独自留城</a>
