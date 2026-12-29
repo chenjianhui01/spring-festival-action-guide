@@ -1,5 +1,7 @@
 // 不联网。先检查 GitHub 直接阅读的相对链接，再检查最终 HTML 中的链接、资源和锚点。
 import { readdirSync, readFileSync } from 'node:fs'
+import MiniSearch from 'minisearch'
+import { pathToFileURL } from 'node:url'
 import { answers, chapters } from '../docs/.vitepress/guide.mjs'
 import config from '../docs/.vitepress/config.mjs'
 
@@ -21,6 +23,17 @@ function checkSource() {
     ...files('.github').map(f => '.github/' + f), ...files('scripts').map(f => 'scripts/' + f),
     'package.json', 'package-lock.json'
   ])
+  // 源文件使用 GitHub 标题片段。网站按最终生成的 HTML 单独核对。
+  const headings = new Map(markdown.map(file => {
+    const titles = new Set()
+    for (const [, title] of read(file).matchAll(/^#{1,6} (.+)$/gm)) {
+      const slug = title.trim().toLowerCase().replace(/[^\p{L}\p{M}\p{N} _-]/gu, '').replaceAll(' ', '-')
+      let id = slug
+      for (let i = 1; titles.has(id); i++) id = slug + '-' + i
+      titles.add(id)
+    }
+    return [file, titles]
+  }))
   const sources = new Map()
   let checked = 0
   for (const file of markdown) {
@@ -32,6 +45,9 @@ function checkSource() {
       const url = here('/' + file, href)
       if (url.origin !== origin) continue
       const target = decodeURIComponent(url.pathname.slice(1))
+      if (url.hash && headings.has(target)) {
+        verify(headings.get(target).has(decodeURIComponent(url.hash.slice(1))), file + ' GitHub 小节不存在 ' + href)
+      }
       linked.add(target)
       verify(known.has(target), file + ' 链接无效 ' + href)
       checked++
@@ -46,8 +62,20 @@ function checkSource() {
     if (file !== intro) verify(sources.get('docs/' + intro).has('docs/' + file), intro + ' 目录缺少 ' + file)
   }
   const readme = read('README.md')
-  for (const item of answers()) {
-    verify(readme.includes(item.replies[0]), '请同步 README 中的首句 ' + item.label)
+  verify(readme.includes('四篇共 **' + menu.size + ' 页**'), 'README 总页数不一致')
+  for (const group of chapters) {
+    verify(readme.includes(group.text + ' · ' + group.items.length + ' 页'), 'README 页数不一致 ' + group.text)
+  }
+  const places = pages.filter(name => name.startsWith('customs/places/')).length
+  verify(readme.includes(places + ' 地年俗'), 'README 地方条目数不一致')
+  const topics = answers()
+  verify(readme.includes(topics.length + ' 个饭桌问题和 ' + topics.length * 3 + ' 种答法'), 'README 话术数量不一致')
+  const table = read('docs/social/index.md')
+  for (const [i, item] of topics.entries()) {
+    for (const line of [item.question, ...item.replies.slice(0, 2)]) {
+      verify(table.includes(line), '请同步社交速查表 ' + item.label)
+      if (i < 5) verify(readme.includes(line), '请同步 README 示例 ' + item.label)
+    }
   }
   console.log('已检查 ' + markdown.length + ' 份 Markdown，' + checked + ' 个相对链接及首页话术。')
 }
@@ -78,5 +106,33 @@ function checkSite() {
   console.log('已检查 ' + html.length + ' 份 HTML（含 404 页），' + checked + ' 个站内链接与资源引用。站点前缀 ' + base)
 }
 
-if (process.argv.includes('--site')) checkSite()
+async function checkSearch() {
+  const directory = dist + 'assets/chunks/'
+  const name = readdirSync(directory).find(file => file.startsWith('@localSearchIndexroot.') && file.endsWith('.js'))
+  verify(name, '找不到本地中文搜索索引')
+  const index = (await import(pathToFileURL(directory + name).href)).default
+  const { options, searchOptions } = config.themeConfig.search.options.miniSearch
+  const db = MiniSearch.loadJSON(index, {
+    fields: ['title', 'titles', 'text'], storeFields: ['title', 'titles'],
+    searchOptions: { prefix: true, ...searchOptions }, ...options
+  })
+  const tests = {
+    被骗了怎么办: 'scams', 丢手机: 'station', 不想喝酒: 'toasts', 过年回谁家: 'visits',
+    夫妻结婚之后回哪家过年: 'visits', 不回家过年: 'rental', 春节加班费: 'holiday-work',
+    抢不到票: 'tickets', 车祸怎么办: 'accident', 手机丢了: 'station', 回谁家: 'visits',
+    被催婚: 'relationships', 抢票: 'tickets', 初一加班: 'holiday-work', 喝多了: 'toasts',
+    孩子走失: 'outing', 寄养: 'spending', 给父母多少钱: 'parents', 断亲: 'relatives',
+    失业回家: 'hard-year', 亲人离世: 'missing', 普宁英歌: 'puning', 打树花: 'yuxian'
+  }
+  for (const [query, article] of Object.entries(tests)) {
+    const first = db.search(query)[0]?.id
+    verify(first?.split('#')[0].endsWith('/' + article + '.html'), '搜索「' + query + '」首条不符 ' + first)
+  }
+  console.log('搜索首条结果已核对 ' + Object.keys(tests).length + ' 组。')
+}
+
+if (process.argv.includes('--site')) {
+  checkSite()
+  await checkSearch()
+}
 else checkSource()

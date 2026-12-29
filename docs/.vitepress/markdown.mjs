@@ -1,4 +1,10 @@
 // 保留原生 GitHub Markdown。渲染网页时补充可勾选的项目和窄屏表格列名。
+// GitHub 删除中文标点，VitePress 将其转换成连字符。保留已发布的网站地址。
+const siteFragments = new Map([
+  '手机丢了-先护住账户', '视频里像本人-也要回拨核实', '亲戚借卡-代收或帮忙走流水',
+  '已经转了-先做哪几件事', '红包点开-怎么还要填银行卡', '年终奖和节后跳槽-别在饭桌上拍板'
+].map(id => [id.replaceAll('-', ''), id]))
+
 export function enhanceMarkdown(md) {
   // 默认渲染器只输出 tabindex。这里一并保留宽表所需的 class。
   md.renderer.rules.table_open = (tokens, index, options, env, self) => {
@@ -26,6 +32,15 @@ export function enhanceMarkdown(md) {
         tokens[i + 1].children.push(html('</span>'))
       }
 
+      if (token.type === 'inline') {
+        for (const child of token.children) {
+          if (child.type !== 'link_open') continue
+          const [page, fragment] = child.attrGet('href').split('#')
+          if (!fragment || (page && !page.endsWith('.md'))) continue
+          const alias = siteFragments.get(decodeURIComponent(fragment))
+          if (alias) child.attrSet('href', page + '#' + alias)
+        }
+      }
       if (token.type !== 'inline' || tokens[i - 2]?.type !== 'list_item_open') continue
       const first = token.children?.[0]
       const marker = first?.type === 'text' && first.content.match(/^\[([ xX])\]\s+/)

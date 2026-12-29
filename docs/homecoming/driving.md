@@ -74,3 +74,5 @@
 相关提示见[金寨交警春运提示](https://www.ahjinzhai.gov.cn/public/6596361/38326478.html)、[苏州春运出行指南](https://www.suzhou.gov.cn/szsrmzf/mszx/202602/a11003223823424cb9e46550db5c077b.shtml)和[北京交管关于后排安全带的说明](https://jtgl.beijing.gov.cn/jgj/jgxx/94246/mtlj/326032659/index.html)。具体路况以当日沿线通告为准。
 
 [散席时怎么拒酒](../social/toasts.md) · [返回返乡篇](index.md)
+
+[租车验车与押金](spending.md)

@@ -19,7 +19,6 @@ toggle.onclick = () => {
   const expanded = select('.questions').classList.toggle('expanded')
   toggle.setAttribute('aria-expanded', String(expanded))
   toggle.textContent = expanded ? '收起话题 −' : '全部 ' + topics.length + ' 题 ＋'
-  if (!expanded && current >= 5) show(0, 0)
 }
 questions.forEach((button, index) => button.onclick = () => show(index, 0))
 stages.forEach((button, index) => button.onclick = () => show(current, index))

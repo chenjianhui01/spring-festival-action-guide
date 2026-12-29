@@ -10,6 +10,10 @@
 spring-festival-action-guide/
 ├── README.md                         GitHub 首页、饭桌速查、全书导航
 ├── CONTRIBUTING.md                   投稿示例、编辑规则、PR 流程
+├── SOURCES.md                        匿名样本和取材方法
+├── REFERENCES.md                     外部指南使用说明
+├── CHANGELOG.md                      更新记录
+├── ROADMAP.md                        年度复核和后续选题
 ├── DEPLOYMENT.md                     本文
 ├── LICENSE.md                        内容和代码的许可范围及署名示例
 ├── LICENSES/                         CC BY-SA 4.0 和 MIT 的完整文本
@@ -17,6 +21,8 @@ spring-festival-action-guide/
 │   ├── index.md                      网站首页
 │   ├── homecoming/                   01 返乡攻略
 │   │   ├── index.md                  行程总览
+│   │   ├── firsts.md                 第一次这样过年
+│   │   ├── spending.md               春节消费避坑
 │   │   ├── calendar.md               2027 日历与购票提醒
 │   │   ├── budget.md                 往返和人情预算
 │   │   ├── channels.md               买票平台与避坑
@@ -46,6 +52,7 @@ spring-festival-action-guide/
 │   │       ├── hong-kong.md          香港大埔 · 林村许愿，认清三处地方
 │   │       ├── kaifeng.md            河南开封 · 在朱仙镇年画里找一对门神
 │   │       ├── nanjing.md            南京 · 秦淮看灯，带一盏回家
+│   │       ├── puning.md             广东普宁 · 看英歌
 │   │       ├── quanzhou.md           福建泉州 · 年兜蒸碗糕
 │   │       ├── shanghai.md           上海 · 从四喜烤麸到八宝饭
 │   │       ├── shantou.md            广东汕头 · 桃形的红桃粿是甜的吗
@@ -53,9 +60,14 @@ spring-festival-action-guide/
 │   │       ├── suide.md              陕西绥德 · 看秧歌先找伞头
 │   │       ├── taipei.md             台北 · 迪化街办年货
 │   │       ├── tianjin.md            天津 · 除夕包一顿素饺子
-│   │       └── vancouver.md          加拿大温哥华 · 在华埠看新春大游行
+│   │       ├── vancouver.md          加拿大温哥华 · 在华埠看新春大游行
+│   │       └── yuxian.md             河北蔚县 · 暖泉元宵看打树花
 │   ├── social/                       03 社交生存
 │   │   ├── index.md                  饭桌急用
+│   │   ├── hard-year.md              不那么顺利的春节
+│   │   ├── missing.md                亲人离世后的第一个春节
+│   │   ├── relatives.md              亲戚走动和免费帮忙
+│   │   ├── parents.md                父母红包和照护分工
 │   │   ├── ties.md                   人情世故与边界
 │   │   ├── salary.md                 工资和年终奖
 │   │   ├── relationships.md          催婚和相亲
@@ -114,7 +126,7 @@ spring-festival-action-guide/
 ## 为什么选这套工具
 
 - **写作门槛低。** 正文用标准 Markdown 标题、表格、引用、任务列表和相对链接。Vue 只承担网页交互。根目录贡献指南和网站投稿页共享一份正文。
-- **查找方便。** [VitePress 本地搜索](https://vitepress.dev/zh/reference/default-theme-search)在浏览器内查询索引。配置将连续中文拆成相邻双字，输入「催婚」「行花街」可查到文章里的词，不需要单独配置检索服务。
+- **查找方便。** [VitePress 本地搜索](https://vitepress.dev/zh/reference/default-theme-search)在浏览器内查询索引。索引按连续中文双字切分。查询时归并常见口语，允许部分词匹配，优先匹配标题和多个词，不需要单独配置检索服务。
 - **适合一起维护。** 目前是一本以中文为主、持续更新的手册。VitePress 已能覆盖目录、搜索和少量交互。后续若要同时维护多个历史版本，可再评估 [Docusaurus 版本管理](https://docusaurus.io/docs/versioning)。团队已有 Python 文档流程时，[MkDocs](https://www.mkdocs.org/) 也是备选。
 - **构建与托管分开。** Actions 运行构建，Pages 只托管生成的静态文件。发布流程见 [VitePress 部署指南](https://vitepress.dev/zh/guide/deploy) 和 [GitHub Pages 自定义工作流](https://docs.github.com/zh/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)。
 
@@ -136,13 +148,13 @@ npm run check
 npm run docs:preview
 ```
 
-`npm run check` 先校验源文件的相对链接、章节入口和饭桌首句，再构建网页，最后检查 HTML 的链接、锚点、静态资源和离线版本。它不访问外部链接，投稿引用和年度活动安排仍需人工核对。只构建时用 `npm run docs:build`，输出在 `docs/.vitepress/dist/`。
+`npm run check` 先校验相对链接、GitHub 小节标题、目录页数和饭桌速查，再构建网页，最后检查 HTML 的链接、锚点、静态资源、搜索首条结果和离线版本。它不访问外部链接，投稿引用和年度活动安排仍需人工核对。只构建时用 `npm run docs:build`，输出在 `docs/.vitepress/dist/`。
 
 ### 在线和离线共用一份内容
 
 - `npm run check`、`npm run docs:build` 和 `npm run docs:offline` 都会生成 `delivery/spring-festival-action-guide.html`，并将同一份文件放进网站构建目录。正式站首页有「下载离线版」，开发服务器下请先构建，再运行 `npm run docs:preview` 测试下载。
 - 离线版包含正文、图标、插图、原生折叠谜底和饭桌交互。用支持脚本的浏览器打开，可用「在页面中查找」检索全书。外部资料需要联网。某些文件预览器会限制脚本，遇到无法切换话术时，改用浏览器打开，或者直接翻正文。
-- 新增社交专题时同步 `docs/.vitepress/theme/replies.js` 中的当面被问的问题和 `README.md` 里的回怼和拒绝速查表。回答只在相应文章的独立引用行里维护。年度更新时检查 `calendar.md` 的日期、首页日历链接文字、侧栏和搜索示例。如预售期调整，请重新核算每一行提醒日期。
+- 新增饭桌问答时同步 `docs/.vitepress/theme/replies.js` 中的当面被问的问题和 `docs/social/index.md` 的速查表。首页前五题还需同步 README。回答只在相应文章的独立引用行里维护。年度更新时检查 `calendar.md` 的日期、首页日历链接文字、侧栏和搜索示例。如预售期调整，请重新核算每一行提醒日期。
 - 离线文件通过 `scripts/offline.mjs` 从构建后的页面提取正文并重写锚点。不要把 `dist/` 或 `delivery/` 提交到仓库。
 
 本项目使用 VitePress 1.6.4。默认依赖树在初次安装时触发了 npm 审计警告，因此在 `package.json` 里将构建工具 Vite 固定为 6.4.6。这超出该版 VitePress 声明的默认范围。升级时先检查上游依赖范围，再决定是否去掉 `overrides`，并重新运行 `npm audit`、`npm run check` 和开发预览。

@@ -8,29 +8,17 @@
 
 ## 现在就要用
 
-| 眼前的事 | 先翻这里 |
+**遇到紧急情况**　[车祸与报警](docs/homecoming/accident.md) · [被骗后止付](docs/homecoming/scams.md#已经转了先做哪几件事) · [手机丢失](docs/homecoming/station.md#手机丢了先护住账户) · [孩子走失](docs/fun/outing.md#走散了先分清两种情况) · [喝完酒叫不醒](docs/social/toasts.md#有人喝完叫不醒别等他自己醒)
+
+| 今年怎么过 | 先翻这里 |
 | --- | --- |
-| 「有票」要先买加速包，真有用吗 | [火车、机票、大巴在哪买](docs/homecoming/channels.md) · [候补怎么填](docs/homecoming/tickets.md) |
-| 高速堵车、追尾或故障 | [堵车别下车围观](docs/homecoming/driving.md#堵车时怎么等) · [事故避险和报警](docs/homecoming/accident.md) |
-| 算哪天请假、去程回程哪天盯票 | [2027 春节日历](docs/homecoming/calendar.md) · [全家预算](docs/homecoming/budget.md) |
-| 人已经在路上，计划突然变了 | [误车或停运](docs/homecoming/changes.md) · [证件和失物](docs/homecoming/station.md) · [航班取消](docs/homecoming/flight.md) · [退改签来电](docs/homecoming/scams.md) |
-| 假客服催着转钱，手机还在共享屏幕 | [春节反诈与止付](docs/homecoming/scams.md) · [手机丢了先保护账户](docs/homecoming/station.md#手机丢了-先护住账户) |
-| 视频里像本人，亲戚还要借卡走流水 | [AI 视频与假公检法](docs/homecoming/scams.md#视频里像本人-也要回拨核实) · [借卡、代收与跑分](docs/homecoming/scams.md#亲戚借卡-代收或帮忙走流水) |
-| 春节要值班，工资和补休怎么算 | [法定节假日、休息日和值班](docs/social/holiday-work.md) · [2027 春节日历](docs/homecoming/calendar.md) |
-| 结婚后回哪家过年，两边都在等答复 | [五种过法和怎么开口](docs/social/visits.md) · [接父母来过年](docs/homecoming/family.md) |
-| 亲戚凑牌局，群里抢红包还要赔钱 | [春节赌博骗局与拒赌](docs/fun/gambling.md) · [换个不赌钱的游戏](docs/fun/games.md) |
-| 想放烟花，又不知道小区和公园能不能放 | [先查禁放区和限放时段](docs/fun/fireworks.md) · [带孩子出门](docs/fun/outing.md) |
-| 给父母订票，还要带孩子和年货 | [老人和儿童出行](docs/homecoming/family.md) · [能带上车或飞机吗](docs/homecoming/goods.md) |
-| 刚领工资，爸妈替我答应了红包 | [第一年该不该发](docs/social/first-pay.md) · [孩子人数不同，回礼怎么算](docs/social/return-gifts.md) |
-| 第一次登门，礼盒买多了又怕人家要回礼 | [年礼怎么挑和怎么退](docs/social/gifts.md) · [亲戚说睡沙发就行](docs/social/hosting.md) |
-| 父母已随过礼，订了饭店又要我买单 | [两代人的份子钱怎么分](docs/social/gift-money.md) · [聚餐谁来请，单身怎么摊](docs/social/dinner-bill.md) |
-| 亲戚开口借钱，上一笔还没结清 | [借不借、能不能担保](docs/social/loans.md) · [怎么催、怎么分期对账](docs/social/repayment.md) |
-| 「你认识人，不就一句话的事？」 | [找工作与内推](docs/social/favors.md) · [托关系、挂号和还人情](docs/social/connections.md) |
-| 第一次去对象家，到了门口还在认人 | [亲戚称呼表](docs/customs/kinship.md) · [登门礼数](docs/customs/visiting.md) · [拜年怎么开口](docs/customs/greetings.md) |
-| 这顿饭我来张罗，有人晚到 | [八人菜单与订桌确认单](docs/fun/dinner.md) · [留饭和收菜](docs/fun/leftovers.md) · [谁收桌](docs/social/chores.md) |
-| 不回家，担心爸妈把话听成「不想家」 | [在出租屋过春节](docs/fun/rental.md) · [人情世故与边界](docs/social/ties.md) |
-| 不在同一张桌上也想过个好年 | [值班、留校、一个人过年](docs/fun/solo.md) · [跨时区视频拜年](docs/fun/remote.md) |
-| 假期结束，不想用熬夜把进度补回来 | [节后重启与返工](docs/homecoming/after-holiday.md) · [节后想换工作](docs/social/holiday-work.md#年终奖和节后跳槽-别在饭桌上拍板) |
+| 准备出发 | [2027 放假与购票日历](docs/homecoming/calendar.md) · [买票避坑](docs/homecoming/channels.md) · [候补](docs/homecoming/tickets.md) · [高速堵车](docs/homecoming/driving.md#堵车时怎么等) |
+| 第一次这样过年 | [带对象回家、带宝宝出行、接父母来等十种情况](docs/homecoming/firsts.md) · [婚后回哪家](docs/social/visits.md) |
+| 花钱前拿不准 | [酒店、租车、年夜饭和寄养](docs/homecoming/spending.md) · [红包回礼](docs/social/return-gifts.md) · [给父母多少钱](docs/social/parents.md) |
+| 亲戚开口求帮忙 | [免费帮忙与人情](docs/social/relatives.md) · [借钱](docs/social/loans.md) · [托关系](docs/social/connections.md) · [借卡风险](docs/homecoming/scams.md#亲戚借卡代收或帮忙走流水) |
+| 一起过年 | [年夜饭](docs/fun/dinner.md) · [谁买单](docs/social/dinner-bill.md) · [拒绝赌局](docs/fun/gambling.md) · [烟花安全](docs/fun/fireworks.md) |
+| 今年不回去 | [出租屋过年](docs/fun/rental.md) · [留校或值班](docs/fun/solo.md) · [加班费怎么算](docs/social/holiday-work.md) |
+| 这一年不太容易 | [失业、负债、落榜和分手](docs/social/hard-year.md) · [亲人离世后的第一个春节](docs/social/missing.md) |
 
 ## 饭桌急用，先抄一句
 
@@ -44,48 +32,17 @@
 | [「不喝就是不给我面子？」](docs/social/toasts.md) | 「我喝茶就扫兴，您逼人喝酒倒挺助兴？」 | 「我不喝。别给我倒，也别让别人替我喝。」 |
 | [「人家都包那么多，你怎么才给这点？」](docs/social/red-envelopes.md) | 「嫌少您可以添，别拿我的钱包给您撑面子。」 | 「我按自己的预算给，不跟别人比。」 |
 
-<details>
-<summary>人情往来五题 · 刚工作、回礼、送礼、催还钱和留宿</summary>
-
-| 听见这句 | 想直接回怼 | 只想说不 |
-| --- | --- | --- |
-| [「都领工资了，不给每个孩子发个红包？」](docs/social/first-pay.md) | 「我才上了几个月班，怎么还得兼职当财神？」 | 「今年我不给晚辈单独发，别替我答应。」 |
-| [「你家孩子收了两百，我家俩，怎么一人就一百？」](docs/social/return-gifts.md) | 「咱俩都掏了两百，怎么就我一个人小气了？」 | 「这次按一家两百给。孩子在场，别比金额。」 |
-| [「第一次去对象家，就拎这点东西？」](docs/social/gifts.md) | 「我去拜年，还是去给他家进货？」 | 「礼物我们俩挑好了，预算就这么多。」 |
-| [「大过年的，哪有上门要钱的？」](docs/social/repayment.md) | 「您也挑个还钱的日子吧，别光挑我开口的日子。」 | 「这笔钱已经到期了。请告诉我哪天还、能还多少。」 |
-| [「来你家住几天，睡沙发还不行吗？」](docs/social/hosting.md) | 「您只管睡沙发，做饭、换床单、陪客的活儿谁包了？」 | 「这次家里不留宿，请先订好住处再出发。」 |
-
-</details>
-
-<details>
-<summary>再看十题 · 工作、买房、成绩、胖瘦、借钱、回谁家、内推、表演、拍照和家务</summary>
-
-| 听见这句 | 想直接回怼 | 只想说不 |
-| --- | --- | --- |
-| [「工作还没着落？你怎么就不去考编？」](docs/social/work.md) | 「您是有合适的岗位，还是就想当众说我没工作？」 | 「工作我自己选，离职原因不在这儿聊。」 |
-| [「都工作几年了，怎么还租房？」](docs/social/housing.md) | 「您是准备出首付，还是准备帮还月供？」 | 「我现在就租房。买不买、在哪买我自己定。」 |
-| [「这回考第几？你表姐可考得不错。」](docs/social/study.md) | 「您今年单位考核排第几？咱们也比比？」 | 「我不报排名，也不拿自己跟她比。」 |
-| [「又胖了吧，怎么还吃？」](docs/social/appearance.md) | 「我胖没胖先放一边，您说话一直这么没分寸吗？」 | 「请别评价我的身材。我吃多少自己决定。」 |
-| [「你挣那么多，借我点钱怎么了？」](docs/social/loans.md) | 「我有钱和我欠你钱，是一回事吗？」 | 「这笔钱我不借，也不做担保。」 |
-| [「结了婚，除夕当然得回我们家吧？」](docs/social/visits.md) | 「我们俩要是都说『当然回我家』，您教教我怎么分身？」 | 「两边都是家。今年怎么过，我们俩商量好了。」 |
-| [「你把表弟弄进你们公司不就行了？」](docs/social/favors.md) | 「我要能一句话定谁入职，您猜我还用不用打卡？」 | 「我不承诺录用，也不托人破例。」 |
-| [「给大家表演一个，表演完才有红包！」](docs/social/kids.md) | 「谁点的节目谁先来一个。怎么每年光让小孩演？」 | 「孩子说不演，别拿红包当条件。」 |
-| [「全家福我直接发朋友圈了啊？」](docs/social/photos.md) | 「我答应拍照，什么时候答应您替我发了？」 | 「有我这张请别发，已经发了就删掉。」 |
-| [「你去厨房忙吧，我们先吃了。」](docs/social/chores.md) | 「做饭时我是自家人，吃饭时就没我的座了？」 | 「我先吃饭。收桌和洗碗请换人。」 |
-
-</details>
-
-[网页版可以切换和复制](https://chenjianhui01.github.io/spring-festival-action-guide/#quick-title)。爸妈抢着报工资、亲戚拿旧人情压你，或者你刚才说重了，翻到[人情世故](docs/social/ties.md)看怎么收场。[旁人也能搭把手](docs/social/index.md)。
+[查看全部 20 题](docs/social/index.md) · [网页切换和复制 60 种回答](https://chenjianhui01.github.io/spring-festival-action-guide/#quick-title) · [刚才说重了怎么收场](docs/social/ties.md)
 
 ## 目录导航 · Table of Contents
 
-四篇共 **72 页**，含每篇的入口页。每一篇都从「你遇到了什么」开始，整本手册不用从头读。
+四篇共 **83 页**，含每篇的入口页。每一篇都从「你遇到了什么」开始，整本手册不用从头读。
 
 | 篇章 | 值得收藏的几页 |
 | --- | --- |
-| [01 返乡攻略 · 16 页](docs/homecoming/index.md) | [行李清单](docs/homecoming/packing.md) · [长途自驾](docs/homecoming/driving.md) · [换乘时间倒推](docs/homecoming/transit.md) · [买错票怎么改](docs/homecoming/changes.md) · [春节反诈](docs/homecoming/scams.md) · [节后重启](docs/homecoming/after-holiday.md) |
-| [02 各地习俗 · 20 页](docs/customs/index.md) | [从腊八到元宵](docs/customs/year.md) · [北京庙会](docs/customs/places/beijing.md) · [汕头红桃粿](docs/customs/places/shantou.md) · [新加坡捞鱼生](docs/customs/places/singapore.md) · [温哥华新春大游行](docs/customs/places/vancouver.md) |
-| [03 社交生存 · 26 页](docs/social/index.md) | [替伴侣解围](docs/social/children.md) · [劝酒与散席](docs/social/toasts.md) · [红包预算](docs/social/red-envelopes.md) · [两家都想吃除夕饭](docs/social/visits.md) · [春节值班与加班](docs/social/holiday-work.md) · [晒娃和转发](docs/social/photos.md) |
+| [01 返乡攻略 · 18 页](docs/homecoming/index.md) | [十种第一次](docs/homecoming/firsts.md) · [行李清单](docs/homecoming/packing.md) · [长途自驾](docs/homecoming/driving.md) · [换乘时间倒推](docs/homecoming/transit.md) · [买错票怎么改](docs/homecoming/changes.md) · [春节反诈](docs/homecoming/scams.md) · [节后重启](docs/homecoming/after-holiday.md) |
+| [02 各地习俗 · 22 页](docs/customs/index.md) | [普宁英歌](docs/customs/places/puning.md) · [蔚县打树花](docs/customs/places/yuxian.md) · [从腊八到元宵](docs/customs/year.md) · [北京庙会](docs/customs/places/beijing.md) · [汕头红桃粿](docs/customs/places/shantou.md) · [新加坡捞鱼生](docs/customs/places/singapore.md) · [温哥华新春大游行](docs/customs/places/vancouver.md) |
+| [03 社交生存 · 30 页](docs/social/index.md) | [替伴侣解围](docs/social/children.md) · [劝酒与散席](docs/social/toasts.md) · [红包预算](docs/social/red-envelopes.md) · [两家都想吃除夕饭](docs/social/visits.md) · [春节值班与加班](docs/social/holiday-work.md) · [晒娃和转发](docs/social/photos.md) |
 | [04 休闲娱乐 · 13 页](docs/fun/index.md) | [9 种家庭游戏](docs/fun/games.md) · [春节赌博骗局](docs/fun/gambling.md) · [烟花爆竹与禁放](docs/fun/fireworks.md) · [18 道灯谜](docs/fun/riddles.md) · [家庭春晚](docs/fun/party.md) · [半日出游](docs/fun/outing.md) |
 | [一起写](CONTRIBUTING.md) | [投稿示例和流程](CONTRIBUTING.md) · [完整目录、检查与网站部署](DEPLOYMENT.md) |
 
@@ -95,105 +52,7 @@
 2. **进门前**，先和同伴约好谁来挡哪一题。[接应的人可以这样说](docs/social/index.md)。
 3. **吃完饭**，挑个[五分钟的游戏](docs/fun/games.md)。谁洗碗另议，别让做饭的人继续主持全场。
 
-在 GitHub 点上面的相对链接就能直接读。想在本地预览，安装 Node.js 24 后，在仓库根目录执行下面两条命令。
-
-```sh
-npm ci
-npm run docs:dev
-```
-
-交稿前运行 `npm run check` 检查内容、网站和离线版。离线文件保存在 `delivery/spring-festival-action-guide.html`。更多说明见[本地构建与 Pages 发布](DEPLOYMENT.md)。
-
-## 资料怎么用
-
-- **规则看范围和日期。** 返乡篇以中国内地出行为主。放假通知和按预售期倒推的提醒分开标注，临时变化看运营方当日公告。跨境出行逐段查航司和出入境要求。
-- **习俗看地方和家庭。** 十五地条目记录具体场合和第一次参与的办法。往届活动不会自动顺延到今年。
-- **经验看具体处境。** 从小红书、知乎、微博、抖音和哔哩哔哩的公开讨论里找场景，优先读相关度高、互动多的内容和反例。对白按意思匿名整理，演绎视频只当情境线索。菜单、分工、时长和费用的演算不代表统一标准。
-- **资料链接只保留官方来源。** 规则查铁路、民航、交警等主管部门，地方活动看场馆和主办方。正文不放社交原帖、营销号、带货或返佣链接。游戏资料可查活动主办方和公共文化机构的介绍。
-
-<details>
-<summary>这些问题从哪儿来？看一组匿名取材记录</summary>
-
-2026 年 12 月 28 日整理。下表每行是一条公开内容及其讨论的页面读数，用来说明怎么选题。高互动的演绎也可能只是段子。看意见分歧时，会另外读互动不高但问题具体的经历。
-
-| 平台与检索方向 | 这条内容当时显示的互动 | 用在手册哪儿 |
-| --- | --- | --- |
-| 微博 · 过年亲戚问工资 | 1,926 赞，25 条评论 | [把工资报低了，还是被追问存款](docs/social/salary.md) |
-| 知乎 · 过年应付亲戚，按最多赞同看 | 1.1 万赞同，383 条评论 | [自己回城了，父母还要和亲戚来往](docs/social/ties.md) |
-| 抖音 · 过年回怼亲戚 | 一条演绎显示 283.2 万赞、168,681 条评论 | [把想说的、能直接拒绝的和留情面的版本分开](docs/social/index.md) |
-| 小红书 · 一个人过春节不回家 | 一篇独自过除夕的笔记有 869 赞、3,065 条评论 | [喜欢独处，亲友却担心你可怜](docs/fun/rental.md) |
-| 哔哩哔哩 · 出租屋年夜饭 | 112 万播放，7,184 条弹幕 | [一个人吃饭，按厨房条件选做法](docs/fun/solo.md) |
-
-检索结果会随时间和排序变化。播放、弹幕、赞同、评论各自统计，不相加、不排名，不拿互动量证明做法安全或推算买票成功率。为保护当事人，这里不留账号、原帖跳转或聊天截图。
-
-</details>
-
-<details>
-<summary>人情往来的不同意见 · 红包、年礼、借还钱、托关系、留宿和聚餐</summary>
-
-2026 年 12 月 28 日补查，这里选出 18 则。小红书、微博从综合结果里筛选相关讨论，知乎按「最多赞同」查看。第二列是帖子或回答的读数，最后一列出现的点赞数属于**某一条评论或回复**。不同意见分别保留，不能把高赞跟帖当成发帖人的后续。
-
-| 平台与检索方向 | 笔记、微博或回答 | 我们留下的分歧和细节 |
-| --- | --- | --- |
-| 小红书 · 工作第一年发红包 | 1,216 赞，4,338 条评论 | [给长辈](docs/social/first-pay.md)的习惯不一。1,081 赞的留言说家里不兴给，809 赞的回复说自家一工作就被要求给 |
-| 小红书 · 未婚要不要给孩子发 | 548 赞，3,946 条评论 | 一条 2,734 赞评论担心收的人要想办法回礼。[先问父母原来那份还发不发](docs/social/red-envelopes.md) |
-| 小红书 · 一家一个，一家两个 | 341 赞，4,635 条评论 | 573 赞评论按孩子算，973 赞回复按大人支出算。[两种算法放一张表里](docs/social/return-gifts.md) |
-| 小红书 · 压岁钱互免 | 3,843 赞，1.3 万条评论 | 仅取评论。7,404 赞建议互免，918 赞的回复提到自家刚有孩子就被提议免礼的委屈 |
-| 知乎 · 第一份工资和过年红包 | 54 赞同，102 条评论 | 两个孩子收两份 100，给对方一个孩子回 200，长辈还是嫌少。和上面的家庭分开记 |
-| 小红书 · 给老人送什么 | 7,003 赞，492 条评论 | [轻便折椅和常穿的马甲](docs/social/gifts.md)都来自跟帖。重点看东西送过去以后有没有人用 |
-| 微博 · 走亲戚送牛奶 | 104 赞，28 条评论 | 探望长辈才知道对方不爱喝纯奶。别把自己家常买的等同于别人喜欢的 |
-| 小红书 · 亲戚借钱怎么拒绝 | 381 赞，1,590 条评论 | [周转一千还要保密](docs/social/loans.md)。作者补充最后没借，跟帖里有人建议转发私聊，正文解释了这样做的风险 |
-| 知乎 · 亲戚借钱还钱 | 5,419 赞同，1,223 条评论 | [四万元拖了五年](docs/social/repayment.md)，提醒后次日还清。亲友对钱是怎么凑来的猜测不采信 |
-| 知乎 · 主动分次还钱 | 723 赞同，71 条评论 | 这是朋友间的借款。还不了钱的月份也联系，后来更新已还清。只用可以辨明的顺序 |
-| 知乎 · 帮亲戚介绍工作 | 548 赞同，50 条评论 | [递简历与替人背书](docs/social/favors.md)的区别，求职者和用人方对薪资的期待不同 |
-| 微博 · 朋友内推成功 | 1,868 赞，937 条评论 | 介绍人收到公司奖励。和求职者要不要另外答谢分开讲 |
-| 微博 · 帮忙挂号 | 392 赞，51 条评论 | [岳父转托给陌生人约专家](docs/social/connections.md)，连带接送、垫钱是其他评论者的经历 |
-| 小红书 · 亲戚来家里住 | 856 赞，381 条评论 | [八天没能单独陪父母](docs/social/hosting.md)。3,376 赞建议提前问房间，491 赞回复提醒妈妈也想见姐妹 |
-| 小红书 · 父母随礼还要不要单独随 | 555 赞，1,224 条评论 | [父亲一份、两姐妹各一份](docs/social/gift-money.md)。293 赞的评论看重另立一户，804 赞的回复愿意减少和远亲的往来 |
-| 知乎 · 亲戚结婚与父母随礼 | 137 赞同，95 条评论 | 婚后头三年中秋和春节都走亲戚，答主只想走第一年。与长辈沟通过，没写以后具体怎么执行 |
-| 小红书 · 家人聚餐谁付钱 | 1,727 赞，777 条评论 | 仅取评论。[三口、三口和一个人，怎么分一桌饭钱](docs/social/dinner-bill.md)。146 赞说谁组织谁付，99 赞担心以后没人敢约 |
-| 微博 · 年夜饭亲戚买单 | 342 赞，21 条评论 | 从等父母分压岁钱到为过年买单。没有说自己负担了一整桌亲戚的餐费 |
-
-这些是公开自述、提问和跟帖的匿名摘要，未独立核实当事人身份或全部经过。涉及官方案件、法律条文和办事流程的内容在对应章节另附官方资料。没看到后续，就只记到提问为止。答法是根据分歧归纳的示例，金额演算会注明前提。
-
-</details>
-
-<details>
-<summary>婚后团聚、牌局与反诈 · 10 则公开讨论，哪些细节进了手册</summary>
-
-2026 年 12 月 28 日查阅。小红书、微博、哔哩哔哩从综合结果中选取，知乎按最多赞同查看。第二列是原内容的页面读数，第三列单独注明跟帖的点赞数。互动量只用于筛选话题，不能推算多少家庭会这么做。
-
-| 平台与检索方向 | 帖子、回答或视频 | 取材与取舍 |
-| --- | --- | --- |
-| 小红书 · 婚后回谁家 | 2,839 赞，817 条评论 | 602 赞的评论提到轮流、分开、两家一起过。158 赞的回复提醒，午晚餐各一家也有人让了一步 |
-| 微博 · 夫妻过年回谁家 | 2,587 赞，152 条评论 | 只看评论。有人想各自陪父母，也有人提到往常谁在照顾家人。视频剧情不当实事 |
-| 知乎 · 婚后第一次过年 | 6,107 赞同，695 条评论 | [进门有铺好的床和喜欢的菜](docs/social/visits.md)。谁能真正休息，关系到明年愿不愿意再去 |
-| 知乎 · 父母说不用回来 | 266 赞同，177 条评论 | 连续两年初八以后才回自己父母家。想听到伴侣主动问一句，未见后续安排 |
-| 小红书 · 亲戚喊打牌 | 99 赞，646 条评论 | 282 赞的评论说难得玩一晚，发帖人补充家里已玩了几个下午。97 赞的建议是只玩不带钱 |
-| 知乎 · 网络赌博骗局 | 5,275 赞同，673 条评论 | [兼职、垫款和提现](docs/fun/gambling.md)。当事人拒绝再垫钱，未据此推断最终损失 |
-| 哔哩哔哩 · 警方反赌视频 | 4.2 万播放，1,850 赞，150 条评论 | 页面标有精选评论。544 赞留言提出谁能控制输赢的问题，具体案件另查警方记录 |
-| 小红书 · 航班退改签诈骗 | 2,917 赞，1,468 条评论 | 14 赞的跟帖提到次日赶着看比赛，一着急就进了会议。不猜测行程信息如何外泄 |
-| 微博 · 接到 96110 | 201 赞，10 条评论 | 预警提到的号码在通话记录里找不到。保留困惑，不据此断定误报 |
-| 知乎 · 家人受骗怎么安慰 | 248 赞同，873 条评论 | 已经告诉父母，仍担心怎么过年。用于[家人可以先说什么](docs/homecoming/scams.md)，不编造追回结果 |
-
-有些经历发生在平日。手册借它们提醒春节里可能遇到的风险，不把它们算作春节发案数据。法律边界、报警与止付看正文所附法院、公安机关等官方资料。
-
-</details>
-
-开源项目 `eternity4719/HowToLiveBetter`（正文 CC BY 4.0）第 9 章第 13 条及第 14 章第 4、5 条提供了选题线索。这里结合春节牌局、车站丢手机和异常扣款重新查证、撰写。
-
-### 外部指南使用说明
-
-部分指南可通过 [HuiTurn/HowToLiveBetter](https://github.com/HuiTurn/HowToLiveBetter) 聚合查看，四本原始仓库如下。具体内容回到原始仓库核对，许可和使用方式如下。
-
-| 来源 | 许可 | 本项目如何使用 |
-| --- | --- | --- |
-| [《人情世故指南》](https://github.com/changxueyi/renqing-shigu) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | 直接引入并改写第 11 章第 16、17 条，分别用于[返程前道别](docs/homecoming/after-holiday.md#返程前留十分钟道别)和[饭桌借钱先移到私下](docs/social/loans.md#饭桌上第一次开口借钱先把决定移到私下)。第 13 条作为[烟花爆竹与禁放](docs/fun/fireworks.md)的选题线索，按官方条例重新撰写。已在对应段落署名并注明修改。 |
-| [《人间防骗指南》](https://github.com/QERSSD/HowToAvoidScams) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | 只作选题线索。视频办案、AI 换脸、借卡跑分和给父母防骗等内容均按公安、法院、央视等官方来源重新核对后改写，未直接复制正文。 |
-| [《人生进阶指南》](https://github.com/byoungd/up) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | 只作选题线索。节后重启、最小行动和家庭沟通方法按春节场景重新撰写，未直接复制正文。 |
-| [《高性价比职场指南》](https://github.com/goodseafly/how-to-make-work-pay) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | 只作选题线索。春节值班、加班费和年终奖内容按国务院、人社部、最高人民法院等官方来源重新核对后改写，未直接复制正文。 |
-
-直接引入的文字保留原许可，并在对应页面标注作者、仓库、许可和修改情况。其余内容为重新核对官方资料后的原创改写。
+本地预览、目录结构和发布步骤见[部署说明](DEPLOYMENT.md)。
 
 ## 给家乡留个座位
 
@@ -205,24 +64,9 @@ npm run docs:dev
 
 ## 项目进度
 
-- [x] 四篇手册增补到 75 页，含 15 地年俗、20 个饭桌问题的 60 种答法和过节操作清单。
-- [x] 网站与 Markdown 共用正文，提供中文搜索、投稿表单、自动检查和离线版。
-- [x] 对照公开讨论和评论，整理同一场景下的回怼、拒绝和婉拒，补上追问与同桌接话。
-- [x] 补充人情往来、独居过年，核对五个平台的公开内容与评论。
-- [x] 依据交通部门、铁路和监管机构公开资料，补购票选择、堵车、事故与应急处置。
-- [x] 补充广州花市、地坛年票和温哥华巡游等当年信息，按有记录的票价和消费案例说明预算。
-- [x] 已检查网页和离线版、站内导航、手机阅读与官方资料链接。推送主分支后由 GitHub Actions 检查并发布到 Pages。
-- [x] 复核小红书、微博、知乎的红包、年礼、借还钱、托关系与留宿讨论，区分原作者的后续和读者建议。
-- [x] 增补刚工作发红包、孩子人数不同、年礼、催款、托关系和留宿，扩充借钱、内推与旧人情。
-- [x] 复核资料链接、手机排版和离线版，检查 20 题的切换、复制与正文跳转。
-- [x] 补查亲友聚餐和人情礼账，整理父母随礼、婚后年礼和家庭聚餐分账。
-- [x] 复测 83 组搜索词、四种分账算例和 77 个阅读页在 11 种屏幕宽度下的排版，核对离线版。
-- [x] 复核婚后团聚的不同安排和照料分工，更新休闲篇目录。
-- [x] 补充春节反诈、赌博骗局、车站丢手机的处理办法和给家人的暖心提醒。
-- [x] 复测婚后团聚、防骗与拒赌的站内搜索、页面跳转、手机阅读和离线版。
-- [x] 对照四本 GitHub 指南核对许可与选题，补充节后重启、春节值班加班、AI 视频反诈、借卡跑分、烟花爆竹和家庭沟通方法。
-- [x] 复测新增页面、搜索词、手机排版和离线版，发布到 GitHub Pages。
-- [ ] 下一轮结合读者投稿补地方差异。春运公告和各地活动时间发布后，复核购票提醒、开放日期与预约入口。
+已整理 17 地年俗、20 个饭桌问题和 60 种答法。首页已增加五个急用入口，口语搜索、手机排版与离线阅读已复测。下一步跟进春运及各地新公告。
+
+[取材记录](SOURCES.md) · [外部指南与署名](REFERENCES.md) · [更新记录](CHANGELOG.md) · [下一步和年度复核](ROADMAP.md)
 
 ## 许可
 

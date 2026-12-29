@@ -143,7 +143,8 @@ a:focus-visible, button:focus-visible {
 .more-topics:hover { background: #902718; }
 .stages { display: flex; align-items: center; }
 .questions { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); width: min(100%, 525px); gap: 7px; }
-.questions:not(.expanded) button:nth-child(n+6) { display: none; }
+.questions:not(.expanded) button:nth-child(n+6):not([aria-pressed="true"]),
+.questions:not(.expanded):has(button:nth-child(n+6)[aria-pressed="true"]) button:nth-child(5) { display: none; }
 .questions button, .stages button, .tools button, .tools a { min-height: 40px; }
 .questions button {
   padding: 6px 5px; white-space: nowrap;
@@ -210,6 +211,26 @@ a:focus-visible, button:focus-visible {
   gap: 7px;
 }
 .copy:hover { background: #8d2113; }
+.urgent, .paths nav, .wish { display: flex; flex-wrap: wrap; align-items: center; }
+.urgent {
+  margin: 4px 0 20px;
+  background: #ffefdd;
+  border-radius: 12px;
+  padding: 6px 16px;
+  gap: 0 26px;
+  color: #713822;
+  font-size: 15px;
+}
+.urgent strong { color: var(--red); }
+.urgent a, .paths nav a { display: block; line-height: 38px; font-weight: 600; }
+.urgent a { color: #713822; }
+.paths { margin-top: 32px; }
+.paths nav { gap: 8px; }
+.paths nav a { color: var(--jade); background: #edf2e8; padding-inline: 16px; border-radius: 8px; font-size: 15px; }
+.paths nav a:hover { background: #dceadf; }
+.wish { gap: 0 18px; margin-top: 28px; border-top: 1px solid var(--rule); padding-top: 18px; }
+.wish p { font-family: var(--serif); font-weight: 650; margin-right: auto; }
+.wish a { color: var(--jade); font-size: 14px; line-height: 36px; }
 .chapters { margin-top: 38px; }
 .section-head { margin-bottom: 16px; }
 .section-head a { font-size: 15px; font-weight: 550; padding-block: 5px; }
@@ -261,7 +282,12 @@ a:focus-visible, button:focus-visible {
   .answer-actions { align-items: stretch; flex-direction: column; margin-top: 17px; gap: 14px; }
   .stages button { flex: 1; font-size: 14px; padding-inline: 1px; }
   .copy { padding: 9px 15px; min-width: 118px; }
-  .chapters { margin-top: 30px; }
+  .paths, .chapters { margin-top: 26px; }
+  .paths nav, .urgent { display: grid; text-align: center; }
+  .urgent { grid-template-columns: repeat(3, 1fr); gap: 0; padding: 3px; margin: 0 0 14px; font-size: 14px; }
+  .paths nav { grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .paths nav a { font-size: clamp(12px, 3.5vw, 14px); padding: 0; }
+  .wish p { width: 100%; font-size: 15px; }
   .section-head { margin-bottom: 12px; }
   .shelf article { padding: 0 14px; }
   .shelf h3 { font-size: 20px; }

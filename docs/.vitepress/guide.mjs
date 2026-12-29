@@ -24,6 +24,8 @@ const group = (folder, title, items) => ({
 export const chapters = [
   group('homecoming', '返乡攻略', [
     ['', '行程总览'],
+    ['firsts', '第一次这样过年'],
+    ['spending', '春节消费避坑'],
     ['calendar', '2027 日历与购票提醒'],
     ['budget', '往返和人情预算'],
     ['channels', '买票平台与避坑'],
@@ -50,6 +52,10 @@ export const chapters = [
   ]),
   group('social', '社交生存', [
     ['', '饭桌急用'],
+    ['hard-year', '不那么顺利的春节'],
+    ['missing', '亲人离世后的第一个春节'],
+    ['relatives', '亲戚走动和免费帮忙'],
+    ['parents', '父母红包和照护分工'],
     ['ties', '人情世故与边界'],
     ['salary', '工资和年终奖'],
     ['relationships', '催婚和相亲'],
